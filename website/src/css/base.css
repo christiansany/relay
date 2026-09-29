@@ -580,7 +580,7 @@ kbd {
   height: var(--rd-nav-height);
   box-shadow: inset 0 -1px 0 var(--rd-color-border);
 }
-.navbar-sidebar__items .menu__link {
+.navbar-sidebar__items .menu__link:not(.rd-sidebar-link) {
   font-size: var(--rd-font-size-base);
 }
 .navbar-sidebar__back {
@@ -611,9 +611,7 @@ html [class*='docSidebarContainer'] {
   padding-top: 0;
 }
 .theme-doc-sidebar-container .menu {
-  padding: 16px 16px 48px 0;
-  font-size: var(--rd-font-size-small);
-  font-weight: 500;
+  padding: 16px 20px 64px 0;
   -ms-overflow-style: none;
   scrollbar-width: none;
 }
@@ -623,112 +621,97 @@ html [class*='docSidebarContainer'] {
 .theme-doc-sidebar-container .menu:hover {
   scrollbar-width: thin;
 }
+
+/*
+ * Sidebar items, after react.dev's SidebarLink: depth 0 (directly under a
+ * section heading) is bold, deeper items are smaller and indented. Only the
+ * current page is highlighted; its ancestors are just expanded.
+ */
 .menu__list {
   margin: 0;
 }
 .menu__list .menu__list {
-  padding-left: 12px;
+  padding-left: 0;
   margin-top: 0;
 }
 .menu__list-item:not(:first-child) {
   margin-top: 0;
 }
 .menu__link {
+  display: flex;
+  align-items: center;
   padding: 8px 8px 8px 20px;
   border-radius: 0 var(--rd-radius-card) var(--rd-radius-card) 0;
   color: var(--rd-color-secondary);
-  line-height: 1.4;
+  font-size: var(--rd-font-size-xs);
+  font-weight: 500;
+  line-height: 30px;
   transition: background var(--rd-transition), color var(--rd-transition);
 }
 .menu__link:hover {
   background: var(--ifm-hover-overlay);
-  color: var(--rd-color-primary);
+  color: var(--rd-color-secondary);
   text-decoration: none;
 }
-.menu__link--active,
-.menu__link--active:hover {
-  background: var(--rd-color-highlight);
-  color: var(--rd-color-link);
-  font-weight: 700;
-}
-/* Only the current page is highlighted, not its ancestors */
-.menu__list-item-collapsible .menu__link--active:not([aria-current='page']) {
-  background: transparent;
-  color: var(--rd-color-primary);
-  font-weight: 700;
-}
-.menu__list-item-collapsible .menu__link--active:not([aria-current='page']):hover {
-  background: var(--ifm-hover-overlay);
-}
-.menu__list-item-collapsible {
-  border-radius: 0 var(--rd-radius-card) var(--rd-radius-card) 0;
-}
-.menu__list-item-collapsible:hover {
-  background: transparent;
-}
-.menu__list-item-collapsible--active {
-  background: var(--rd-color-highlight);
-}
-.menu__list-item-collapsible .menu__link {
-  flex: 1;
-}
-.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link {
+.menu__link.rd-sidebar-link--depth-0 {
+  font-size: var(--rd-font-size-small);
   font-weight: 700;
   color: var(--rd-color-primary);
 }
-.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link--active[aria-current='page'] {
+.menu__link.rd-sidebar-link--depth-1 {
+  padding-left: 24px;
+}
+/* react.dev never nests deeper than one level; indent further levels so the
+   hierarchy stays readable. */
+.menu__link.rd-sidebar-link--depth-2 {
+  padding-left: 36px;
+}
+.menu__link.menu__link--active,
+.menu__link.menu__link--active:hover {
+  background: var(--rd-color-highlight);
   color: var(--rd-color-link);
-}
-.menu__caret,
-.menu__link--sublist-caret::after {
-  min-width: 1.5rem;
-  height: 1.5rem;
-  background-size: 1.1rem 1.1rem;
-  opacity: 0.6;
-  border-radius: 50%;
-  padding: 0;
-  margin-right: 4px;
-}
-.menu__caret:hover {
-  background-color: var(--ifm-hover-overlay);
-}
-.menu__caret::before,
-.menu__link--sublist-caret::after {
-  background: var(--ifm-menu-link-sublist-icon-filter, none)
-    url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%235e687e' d='M8.6 5.6a1 1 0 0 0 0 1.4L13.6 12l-5 5a1 1 0 1 0 1.4 1.4l5.7-5.7a1 1 0 0 0 0-1.4L10 5.6a1 1 0 0 0-1.4 0Z'/%3E%3C/svg%3E")
-    50% / 1.1rem 1.1rem no-repeat;
-  transform: rotate(90deg);
-  transition: transform var(--rd-transition);
-}
-.menu__list-item--collapsed .menu__caret::before,
-.menu__list-item--collapsed .menu__link--sublist-caret::after {
-  transform: rotate(0deg);
-}
-html[data-theme='dark'] .menu__caret::before,
-html[data-theme='dark'] .menu__link--sublist-caret::after {
-  filter: invert(70%);
 }
 
-/* Section headers ("GET STARTED", "LEARN RELAY") — html sidebar items */
+/* Section headings ("GET STARTED"): top-level categories without a page */
 .rd-sidebar-section {
-  display: block;
-  padding: 24px 0 8px 20px;
+  margin: 0 0 4px 20px;
   font-size: var(--rd-font-size-xs);
   font-weight: 700;
-  letter-spacing: 0.04em;
+  line-height: 30px;
+  letter-spacing: 0;
   text-transform: uppercase;
   color: var(--rd-color-tertiary);
-  border-top: 1px solid var(--rd-color-border);
-  margin-top: 16px;
 }
-.menu__list > .menu__list-item:first-child > .rd-sidebar-section,
-.menu__list > .rd-sidebar-section-item:first-child .rd-sidebar-section {
-  border-top: 0;
-  margin-top: 0;
-  padding-top: 8px;
+.menu__list-item.rd-sidebar-section-group {
+  list-style: none;
+}
+/* A rule before every section but the first, and before top-level pages that
+   follow a section. */
+.rd-sidebar-section-group:not(:first-child)::before,
+.rd-sidebar-section-group + .menu__list-item:not(.rd-sidebar-section-group)::before {
+  content: '';
+  display: block;
+  margin: 16px 0 8px 20px;
+  border-bottom: 1px solid var(--rd-color-border);
+}
+.rd-sidebar-section-group:not(:first-child) > .rd-sidebar-section {
+  margin-top: 8px;
+}
+
+/* Section headers written as html sidebar items */
+span.rd-sidebar-section {
+  display: block;
 }
 .menu__list-item.rd-sidebar-section-item {
   list-style: none;
+}
+.menu__list-item.rd-sidebar-section-item:not(:first-child) {
+  border-top: 1px solid var(--rd-color-border);
+  margin: 16px 0 0 20px;
+  padding-top: 8px;
+}
+.menu__list-item.rd-sidebar-section-item:not(:first-child) span.rd-sidebar-section {
+  margin-left: 0;
 }
 
 /* Sidebar tag badges */
@@ -739,6 +722,14 @@ html[data-theme='dark'] .menu__link--sublist-caret::after {
 }
 
 /* Main content column */
+/* Like react.dev's article: long identifiers in titles wrap instead of
+   widening the page on phones. */
+article {
+  overflow-wrap: break-word;
+}
+article h1 {
+  overflow-wrap: anywhere;
+}
 [class*='docMainContainer'] {
   background: var(--rd-color-wash);
 }

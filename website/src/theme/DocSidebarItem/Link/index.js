@@ -17,6 +17,7 @@ import Link from '@docusaurus/Link';
 import isInternalUrl from '@docusaurus/isInternalUrl';
 import IconExternalLink from '@theme/Icon/ExternalLink';
 import {IconCanary, IconExperimental} from '@site/src/components/icons';
+import {useSidebarDepth, useScrollIntoViewIfSelected} from '../depth';
 import styles from './styles.module.css';
 
 export function SidebarBadge({customProps}) {
@@ -37,6 +38,9 @@ export default function DocSidebarItemLink({item, onItemClick, activePath, level
   const {href, label, className, autoAddBaseUrl, customProps} = item;
   const isActive = isActiveSidebarItem(item, activePath);
   const isInternalLink = isInternalUrl(href);
+  const depth = useSidebarDepth();
+  const ref = React.useRef(null);
+  useScrollIntoViewIfSelected(ref, isActive);
   return (
     <li
       className={clsx(
@@ -47,7 +51,8 @@ export default function DocSidebarItemLink({item, onItemClick, activePath, level
       )}
       key={label}>
       <Link
-        className={clsx('menu__link', !isInternalLink && styles.menuExternalLink, {
+        ref={ref}
+        className={clsx('menu__link', 'rd-sidebar-link', `rd-sidebar-link--depth-${Math.min(depth, 2)}`, !isInternalLink && styles.menuExternalLink, {
           'menu__link--active': isActive,
         })}
         autoAddBaseUrl={autoAddBaseUrl}

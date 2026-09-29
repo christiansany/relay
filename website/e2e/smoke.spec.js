@@ -45,3 +45,19 @@ test('typography matches react.dev', async ({page}) => {
   });
   expect(h1).toEqual(['40px', '700']);
 });
+
+test('sidebar expands only the path to the current page', async ({page}, testInfo) => {
+  test.skip(testInfo.project.name !== 'desktop', 'the sidebar is a drawer on small screens');
+  await page.goto('/docs/guided-tour/list-data/pagination/');
+  const sidebar = page.locator('.theme-doc-sidebar-menu');
+  const item = label => sidebar.getByRole('link', {name: label, exact: true});
+  await expect(item('Fetching Data')).toHaveAttribute('aria-expanded', 'true');
+  await expect(item('Pagination')).toHaveAttribute('aria-expanded', 'true');
+  await expect(item('Caching')).toHaveAttribute('aria-expanded', 'false');
+  // Clicking a group without a page opens its first page and closes the
+  // group we came from.
+  await item('Caching').click();
+  await expect(page).toHaveURL(/\/reusing-cached-data\/$/);
+  await expect(item('Caching')).toHaveAttribute('aria-expanded', 'true');
+  await expect(item('Fetching Data')).toHaveAttribute('aria-expanded', 'false');
+});
