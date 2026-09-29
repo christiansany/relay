@@ -14,8 +14,8 @@ import {
   useVersions,
 } from '@docusaurus/plugin-content-docs/client';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import Layout from '@theme/Layout';
 import * as React from 'react';
+import StandalonePage from '../components/page/StandalonePage';
 
 function Version() {
   const {siteConfig} = useDocusaurusContext();
@@ -29,10 +29,9 @@ function Version() {
   const repoUrl = `https://github.com/${siteConfig.organizationName}/${siteConfig.projectName}`;
 
   return (
-    <Layout
+    <StandalonePage
       title="Versions"
       description="Relay Versions page listing all documented site versions">
-      <main className="container margin-vert--lg">
         <h1>Relay documentation versions</h1>
 
         {latestVersion && (
@@ -106,8 +105,7 @@ function Version() {
             </table>
           </div>
         )}
-      </main>
-    </Layout>
+    </StandalonePage>
   );
 }
 

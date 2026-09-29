@@ -1,0 +1,51 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 12px;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-card);
+  box-shadow: var(--rd-shadow-inner-border);
+  color: var(--rd-color-secondary);
+  text-align: center;
+  transition: box-shadow var(--rd-transition), transform var(--rd-transition);
+}
+.card:hover {
+  text-decoration: none;
+  box-shadow: var(--rd-shadow-card), var(--rd-shadow-inner-border);
+  transform: translateY(-2px);
+  color: var(--rd-color-primary);
+}
+.card img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 0;
+}
+html[data-theme='dark'] .card img {
+  background: #fff;
+  border-radius: 8px;
+  padding: 4px;
+}
+.caption {
+  font-weight: 700;
+  font-size: var(--rd-font-size-small);
+}
+.description {
+  font-size: var(--rd-font-size-xs);
+  color: var(--rd-color-tertiary);
+}

@@ -1,0 +1,1010 @@
+[
+  {
+    "from": "/docs/",
+    "to": "/learn"
+  },
+  {
+    "from": "/docs/next/",
+    "to": "/learn"
+  },
+  {
+    "from": "/docs/getting-started/quick-start/",
+    "to": "/learn/installation"
+  },
+  {
+    "from": "/docs/next/getting-started/quick-start/",
+    "to": "/learn/installation"
+  },
+  {
+    "from": "/docs/guides/compiler/",
+    "to": "/learn/installation/compiler"
+  },
+  {
+    "from": "/docs/next/guides/compiler/",
+    "to": "/learn/installation/compiler"
+  },
+  {
+    "from": "/docs/getting-started/compiler-config/",
+    "to": "/reference/relay-compiler/configuration"
+  },
+  {
+    "from": "/docs/next/getting-started/compiler-config/",
+    "to": "/reference/relay-compiler/configuration"
+  },
+  {
+    "from": "/docs/getting-started/babel-plugin/",
+    "to": "/learn/installation/babel-plugin"
+  },
+  {
+    "from": "/docs/next/getting-started/babel-plugin/",
+    "to": "/learn/installation/babel-plugin"
+  },
+  {
+    "from": "/docs/getting-started/lint-rules/",
+    "to": "/learn/setup/lint-rules"
+  },
+  {
+    "from": "/docs/next/getting-started/lint-rules/",
+    "to": "/learn/setup/lint-rules"
+  },
+  {
+    "from": "/docs/getting-started/production/",
+    "to": "/learn/setup/production"
+  },
+  {
+    "from": "/docs/next/getting-started/production/",
+    "to": "/learn/setup/production"
+  },
+  {
+    "from": "/docs/editor-support/",
+    "to": "/learn/setup/editor"
+  },
+  {
+    "from": "/docs/next/editor-support/",
+    "to": "/learn/setup/editor"
+  },
+  {
+    "from": "/docs/tutorial/intro/",
+    "to": "/learn/tutorial"
+  },
+  {
+    "from": "/docs/next/tutorial/intro/",
+    "to": "/learn/tutorial"
+  },
+  {
+    "from": "/docs/tutorial/graphql/",
+    "to": "/learn/tutorial/graphql-and-relay"
+  },
+  {
+    "from": "/docs/next/tutorial/graphql/",
+    "to": "/learn/tutorial/graphql-and-relay"
+  },
+  {
+    "from": "/docs/tutorial/queries-1/",
+    "to": "/learn/tutorial/queries"
+  },
+  {
+    "from": "/docs/next/tutorial/queries-1/",
+    "to": "/learn/tutorial/queries"
+  },
+  {
+    "from": "/docs/tutorial/fragments-1/",
+    "to": "/learn/tutorial/fragments"
+  },
+  {
+    "from": "/docs/next/tutorial/fragments-1/",
+    "to": "/learn/tutorial/fragments"
+  },
+  {
+    "from": "/docs/tutorial/arrays-lists/",
+    "to": "/learn/tutorial/arrays-and-lists"
+  },
+  {
+    "from": "/docs/next/tutorial/arrays-lists/",
+    "to": "/learn/tutorial/arrays-and-lists"
+  },
+  {
+    "from": "/docs/tutorial/queries-2/",
+    "to": "/learn/tutorial/preloaded-queries"
+  },
+  {
+    "from": "/docs/next/tutorial/queries-2/",
+    "to": "/learn/tutorial/preloaded-queries"
+  },
+  {
+    "from": "/docs/tutorial/interfaces-polymorphism/",
+    "to": "/learn/tutorial/interfaces-and-polymorphism"
+  },
+  {
+    "from": "/docs/next/tutorial/interfaces-polymorphism/",
+    "to": "/learn/tutorial/interfaces-and-polymorphism"
+  },
+  {
+    "from": "/docs/tutorial/refetchable-fragments/",
+    "to": "/learn/tutorial/refetchable-fragments"
+  },
+  {
+    "from": "/docs/next/tutorial/refetchable-fragments/",
+    "to": "/learn/tutorial/refetchable-fragments"
+  },
+  {
+    "from": "/docs/tutorial/mutations-updates/",
+    "to": "/learn/tutorial/mutations-and-updates"
+  },
+  {
+    "from": "/docs/next/tutorial/mutations-updates/",
+    "to": "/learn/tutorial/mutations-and-updates"
+  },
+  {
+    "from": "/docs/tutorial/organizing-mutations-queries-and-subscriptions/",
+    "to": "/learn/advanced/organizing-graphql-documents"
+  },
+  {
+    "from": "/docs/next/tutorial/organizing-mutations-queries-and-subscriptions/",
+    "to": "/learn/advanced/organizing-graphql-documents"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/environment/",
+    "to": "/learn/fetching-data/environment"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/environment/",
+    "to": "/learn/fetching-data/environment"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/queries/",
+    "to": "/learn/fetching-data/queries"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/queries/",
+    "to": "/learn/fetching-data/queries"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/fragments/",
+    "to": "/learn/fetching-data/fragments"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/fragments/",
+    "to": "/learn/fetching-data/fragments"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/variables/",
+    "to": "/learn/fetching-data/variables"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/variables/",
+    "to": "/learn/fetching-data/variables"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/loading-states/",
+    "to": "/learn/fetching-data/loading-states"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/loading-states/",
+    "to": "/learn/fetching-data/loading-states"
+  },
+  {
+    "from": "/docs/guided-tour/rendering/error-states/",
+    "to": "/learn/fetching-data/error-states"
+  },
+  {
+    "from": "/docs/next/guided-tour/rendering/error-states/",
+    "to": "/learn/fetching-data/error-states"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/connections/",
+    "to": "/learn/lists-and-pagination/connections"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/connections/",
+    "to": "/learn/lists-and-pagination/connections"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/rendering-connections/",
+    "to": "/learn/lists-and-pagination/rendering-connections"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/rendering-connections/",
+    "to": "/learn/lists-and-pagination/rendering-connections"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/pagination/",
+    "to": "/learn/lists-and-pagination/pagination"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/pagination/",
+    "to": "/learn/lists-and-pagination/pagination"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/advanced-pagination/",
+    "to": "/learn/lists-and-pagination/advanced-pagination"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/advanced-pagination/",
+    "to": "/learn/lists-and-pagination/advanced-pagination"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/streaming-pagination/",
+    "to": "/learn/lists-and-pagination/streaming-pagination"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/streaming-pagination/",
+    "to": "/learn/lists-and-pagination/streaming-pagination"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/introduction/",
+    "to": "/learn/updating-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/introduction/",
+    "to": "/learn/updating-data"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/graphql-mutations/",
+    "to": "/learn/updating-data/mutations"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/graphql-mutations/",
+    "to": "/learn/updating-data/mutations"
+  },
+  {
+    "from": "/docs/guided-tour/list-data/updating-connections/",
+    "to": "/learn/updating-data/updating-connections"
+  },
+  {
+    "from": "/docs/next/guided-tour/list-data/updating-connections/",
+    "to": "/learn/updating-data/updating-connections"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/graphql-subscriptions/",
+    "to": "/learn/updating-data/subscriptions"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/graphql-subscriptions/",
+    "to": "/learn/updating-data/subscriptions"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/imperatively-modifying-store-data/",
+    "to": "/learn/updating-data/imperatively-modifying-store-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/imperatively-modifying-store-data/",
+    "to": "/learn/updating-data/imperatively-modifying-store-data"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/imperatively-modifying-linked-fields/",
+    "to": "/learn/updating-data/imperatively-modifying-linked-fields"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/imperatively-modifying-linked-fields/",
+    "to": "/learn/updating-data/imperatively-modifying-linked-fields"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/typesafe-updaters-faq/",
+    "to": "/learn/updating-data/typesafe-updaters-faq"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/typesafe-updaters-faq/",
+    "to": "/learn/updating-data/typesafe-updaters-faq"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/local-data-updates/",
+    "to": "/learn/updating-data/local-data-updates"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/local-data-updates/",
+    "to": "/learn/updating-data/local-data-updates"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/client-only-data/",
+    "to": "/learn/updating-data/client-only-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/client-only-data/",
+    "to": "/learn/updating-data/client-only-data"
+  },
+  {
+    "from": "/docs/guided-tour/updating-data/imperatively-modifying-store-data-unsafe/",
+    "to": "/reference/legacy/imperatively-modifying-store-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/updating-data/imperatively-modifying-store-data-unsafe/",
+    "to": "/reference/legacy/imperatively-modifying-store-data"
+  },
+  {
+    "from": "/docs/guided-tour/refetching/refreshing-queries/",
+    "to": "/learn/refetching/refreshing-queries"
+  },
+  {
+    "from": "/docs/next/guided-tour/refetching/refreshing-queries/",
+    "to": "/learn/refetching/refreshing-queries"
+  },
+  {
+    "from": "/docs/guided-tour/refetching/refetching-queries-with-different-data/",
+    "to": "/learn/refetching/refetching-with-different-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/refetching/refetching-queries-with-different-data/",
+    "to": "/learn/refetching/refetching-with-different-data"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/",
+    "to": "/learn/caching"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/",
+    "to": "/learn/caching"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/fetch-policies/",
+    "to": "/learn/caching/fetch-policies"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/fetch-policies/",
+    "to": "/learn/caching/fetch-policies"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/presence-of-data/",
+    "to": "/learn/caching/presence-of-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/presence-of-data/",
+    "to": "/learn/caching/presence-of-data"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/staleness-of-data/",
+    "to": "/learn/caching/staleness-of-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/staleness-of-data/",
+    "to": "/learn/caching/staleness-of-data"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/rendering-partially-cached-data/",
+    "to": "/learn/caching/rendering-partially-cached-data"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/rendering-partially-cached-data/",
+    "to": "/learn/caching/rendering-partially-cached-data"
+  },
+  {
+    "from": "/docs/guided-tour/reusing-cached-data/filling-in-missing-data/",
+    "to": "/learn/caching/missing-field-handlers"
+  },
+  {
+    "from": "/docs/next/guided-tour/reusing-cached-data/filling-in-missing-data/",
+    "to": "/learn/caching/missing-field-handlers"
+  },
+  {
+    "from": "/docs/guided-tour/accessing-data-without-react/retaining-queries/",
+    "to": "/learn/caching/retaining-queries"
+  },
+  {
+    "from": "/docs/next/guided-tour/accessing-data-without-react/retaining-queries/",
+    "to": "/learn/caching/retaining-queries"
+  },
+  {
+    "from": "/docs/guides/required-directive/",
+    "to": "/learn/errors-and-nullability/required"
+  },
+  {
+    "from": "/docs/next/guides/required-directive/",
+    "to": "/learn/errors-and-nullability/required"
+  },
+  {
+    "from": "/docs/guides/catch-directive/",
+    "to": "/learn/errors-and-nullability/catch"
+  },
+  {
+    "from": "/docs/next/guides/catch-directive/",
+    "to": "/learn/errors-and-nullability/catch"
+  },
+  {
+    "from": "/docs/guides/throw-on-field-error-directive/",
+    "to": "/learn/errors-and-nullability/throw-on-field-error"
+  },
+  {
+    "from": "/docs/next/guides/throw-on-field-error-directive/",
+    "to": "/learn/errors-and-nullability/throw-on-field-error"
+  },
+  {
+    "from": "/docs/guides/semantic-nullability/",
+    "to": "/learn/errors-and-nullability/semantic-nullability"
+  },
+  {
+    "from": "/docs/next/guides/semantic-nullability/",
+    "to": "/learn/errors-and-nullability/semantic-nullability"
+  },
+  {
+    "from": "/docs/guides/alias-directive/",
+    "to": "/learn/advanced/alias"
+  },
+  {
+    "from": "/docs/next/guides/alias-directive/",
+    "to": "/learn/advanced/alias"
+  },
+  {
+    "from": "/docs/guides/data-driven-dependencies/introduction/",
+    "to": "/learn/advanced/data-driven-dependencies"
+  },
+  {
+    "from": "/docs/next/guides/data-driven-dependencies/introduction/",
+    "to": "/learn/advanced/data-driven-dependencies"
+  },
+  {
+    "from": "/docs/guides/data-driven-dependencies/server-3d/",
+    "to": "/learn/advanced/data-driven-dependencies/server"
+  },
+  {
+    "from": "/docs/next/guides/data-driven-dependencies/server-3d/",
+    "to": "/learn/advanced/data-driven-dependencies/server"
+  },
+  {
+    "from": "/docs/guides/data-driven-dependencies/client-3d/",
+    "to": "/learn/advanced/data-driven-dependencies/client"
+  },
+  {
+    "from": "/docs/next/guides/data-driven-dependencies/client-3d/",
+    "to": "/learn/advanced/data-driven-dependencies/client"
+  },
+  {
+    "from": "/docs/guides/data-driven-dependencies/configuration/",
+    "to": "/learn/advanced/data-driven-dependencies/configuration"
+  },
+  {
+    "from": "/docs/next/guides/data-driven-dependencies/configuration/",
+    "to": "/learn/advanced/data-driven-dependencies/configuration"
+  },
+  {
+    "from": "/docs/guides/persisted-queries/",
+    "to": "/learn/advanced/persisted-queries"
+  },
+  {
+    "from": "/docs/next/guides/persisted-queries/",
+    "to": "/learn/advanced/persisted-queries"
+  },
+  {
+    "from": "/docs/guides/network-layer/",
+    "to": "/learn/advanced/network-layer"
+  },
+  {
+    "from": "/docs/next/guides/network-layer/",
+    "to": "/learn/advanced/network-layer"
+  },
+  {
+    "from": "/docs/guides/graphql-server-specification/",
+    "to": "/learn/advanced/graphql-server-specification"
+  },
+  {
+    "from": "/docs/next/guides/graphql-server-specification/",
+    "to": "/learn/advanced/graphql-server-specification"
+  },
+  {
+    "from": "/docs/guides/codemods/",
+    "to": "/reference/tools/codemods"
+  },
+  {
+    "from": "/docs/next/guides/codemods/",
+    "to": "/reference/tools/codemods"
+  },
+  {
+    "from": "/docs/guides/document-comparison/",
+    "to": "/learn/advanced/document-comparison"
+  },
+  {
+    "from": "/docs/next/guides/document-comparison/",
+    "to": "/learn/advanced/document-comparison"
+  },
+  {
+    "from": "/docs/guides/type-emission/",
+    "to": "/learn/setup/typescript-and-flow"
+  },
+  {
+    "from": "/docs/next/guides/type-emission/",
+    "to": "/learn/setup/typescript-and-flow"
+  },
+  {
+    "from": "/docs/guides/testing-relay-components/",
+    "to": "/learn/testing/testing-components"
+  },
+  {
+    "from": "/docs/next/guides/testing-relay-components/",
+    "to": "/learn/testing/testing-components"
+  },
+  {
+    "from": "/docs/guides/testing-relay-with-preloaded-queries/",
+    "to": "/learn/testing/testing-preloaded-queries"
+  },
+  {
+    "from": "/docs/next/guides/testing-relay-with-preloaded-queries/",
+    "to": "/learn/testing/testing-preloaded-queries"
+  },
+  {
+    "from": "/docs/guides/client-schema-extensions/",
+    "to": "/learn/client-data/client-schema-extensions"
+  },
+  {
+    "from": "/docs/next/guides/client-schema-extensions/",
+    "to": "/learn/client-data/client-schema-extensions"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/introduction/",
+    "to": "/learn/client-data/resolvers"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/introduction/",
+    "to": "/learn/client-data/resolvers"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/enabling-resolvers/",
+    "to": "/learn/client-data/resolvers/enabling"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/enabling-resolvers/",
+    "to": "/learn/client-data/resolvers/enabling"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/defining-types/",
+    "to": "/learn/client-data/resolvers/defining-types"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/defining-types/",
+    "to": "/learn/client-data/resolvers/defining-types"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/defining-fields/",
+    "to": "/learn/client-data/resolvers/defining-fields"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/defining-fields/",
+    "to": "/learn/client-data/resolvers/defining-fields"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/return-types/",
+    "to": "/learn/client-data/resolvers/return-types"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/return-types/",
+    "to": "/learn/client-data/resolvers/return-types"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/field-arguments/",
+    "to": "/learn/client-data/resolvers/field-arguments"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/field-arguments/",
+    "to": "/learn/client-data/resolvers/field-arguments"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/context/",
+    "to": "/learn/client-data/resolvers/context"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/context/",
+    "to": "/learn/client-data/resolvers/context"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/derived-fields/",
+    "to": "/learn/client-data/resolvers/derived-fields"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/derived-fields/",
+    "to": "/learn/client-data/resolvers/derived-fields"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/live-fields/",
+    "to": "/learn/client-data/resolvers/live-fields"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/live-fields/",
+    "to": "/learn/client-data/resolvers/live-fields"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/suspense/",
+    "to": "/learn/client-data/resolvers/suspense"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/suspense/",
+    "to": "/learn/client-data/resolvers/suspense"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/errors/",
+    "to": "/learn/client-data/resolvers/errors"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/errors/",
+    "to": "/learn/client-data/resolvers/errors"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/descriptions/",
+    "to": "/learn/client-data/resolvers/descriptions"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/descriptions/",
+    "to": "/learn/client-data/resolvers/descriptions"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/deprecated/",
+    "to": "/learn/client-data/resolvers/deprecation"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/deprecated/",
+    "to": "/learn/client-data/resolvers/deprecation"
+  },
+  {
+    "from": "/docs/guides/relay-resolvers/limitations/",
+    "to": "/learn/client-data/resolvers/limitations"
+  },
+  {
+    "from": "/docs/next/guides/relay-resolvers/limitations/",
+    "to": "/learn/client-data/resolvers/limitations"
+  },
+  {
+    "from": "/docs/api-reference/relay-environment-provider/",
+    "to": "/reference/react-relay/RelayEnvironmentProvider"
+  },
+  {
+    "from": "/docs/next/api-reference/relay-environment-provider/",
+    "to": "/reference/react-relay/RelayEnvironmentProvider"
+  },
+  {
+    "from": "/docs/api-reference/use-relay-environment/",
+    "to": "/reference/react-relay/useRelayEnvironment"
+  },
+  {
+    "from": "/docs/next/api-reference/use-relay-environment/",
+    "to": "/reference/react-relay/useRelayEnvironment"
+  },
+  {
+    "from": "/docs/api-reference/use-preloaded-query/",
+    "to": "/reference/react-relay/usePreloadedQuery"
+  },
+  {
+    "from": "/docs/next/api-reference/use-preloaded-query/",
+    "to": "/reference/react-relay/usePreloadedQuery"
+  },
+  {
+    "from": "/docs/api-reference/use-query-loader/",
+    "to": "/reference/react-relay/useQueryLoader"
+  },
+  {
+    "from": "/docs/next/api-reference/use-query-loader/",
+    "to": "/reference/react-relay/useQueryLoader"
+  },
+  {
+    "from": "/docs/api-reference/load-query/",
+    "to": "/reference/react-relay/loadQuery"
+  },
+  {
+    "from": "/docs/next/api-reference/load-query/",
+    "to": "/reference/react-relay/loadQuery"
+  },
+  {
+    "from": "/docs/api-reference/use-lazy-load-query/",
+    "to": "/reference/react-relay/useLazyLoadQuery"
+  },
+  {
+    "from": "/docs/next/api-reference/use-lazy-load-query/",
+    "to": "/reference/react-relay/useLazyLoadQuery"
+  },
+  {
+    "from": "/docs/api-reference/use-client-query/",
+    "to": "/reference/react-relay/useClientQuery"
+  },
+  {
+    "from": "/docs/next/api-reference/use-client-query/",
+    "to": "/reference/react-relay/useClientQuery"
+  },
+  {
+    "from": "/docs/api-reference/use-fragment/",
+    "to": "/reference/react-relay/useFragment"
+  },
+  {
+    "from": "/docs/next/api-reference/use-fragment/",
+    "to": "/reference/react-relay/useFragment"
+  },
+  {
+    "from": "/docs/api-reference/use-refetchable-fragment/",
+    "to": "/reference/react-relay/useRefetchableFragment"
+  },
+  {
+    "from": "/docs/next/api-reference/use-refetchable-fragment/",
+    "to": "/reference/react-relay/useRefetchableFragment"
+  },
+  {
+    "from": "/docs/api-reference/use-pagination-fragment/",
+    "to": "/reference/react-relay/usePaginationFragment"
+  },
+  {
+    "from": "/docs/next/api-reference/use-pagination-fragment/",
+    "to": "/reference/react-relay/usePaginationFragment"
+  },
+  {
+    "from": "/docs/api-reference/use-prefetchable-forward-pagination-fragment/",
+    "to": "/reference/react-relay/usePrefetchableForwardPaginationFragment"
+  },
+  {
+    "from": "/docs/next/api-reference/use-prefetchable-forward-pagination-fragment/",
+    "to": "/reference/react-relay/usePrefetchableForwardPaginationFragment"
+  },
+  {
+    "from": "/docs/api-reference/use-mutation/",
+    "to": "/reference/react-relay/useMutation"
+  },
+  {
+    "from": "/docs/next/api-reference/use-mutation/",
+    "to": "/reference/react-relay/useMutation"
+  },
+  {
+    "from": "/docs/api-reference/use-subscription/",
+    "to": "/reference/react-relay/useSubscription"
+  },
+  {
+    "from": "/docs/next/api-reference/use-subscription/",
+    "to": "/reference/react-relay/useSubscription"
+  },
+  {
+    "from": "/docs/api-reference/entrypoint-container/",
+    "to": "/reference/react-relay/EntryPointContainer"
+  },
+  {
+    "from": "/docs/next/api-reference/entrypoint-container/",
+    "to": "/reference/react-relay/EntryPointContainer"
+  },
+  {
+    "from": "/docs/api-reference/load-entrypoint/",
+    "to": "/reference/react-relay/loadEntryPoint"
+  },
+  {
+    "from": "/docs/next/api-reference/load-entrypoint/",
+    "to": "/reference/react-relay/loadEntryPoint"
+  },
+  {
+    "from": "/docs/api-reference/use-entrypoint-loader/",
+    "to": "/reference/react-relay/useEntryPointLoader"
+  },
+  {
+    "from": "/docs/next/api-reference/use-entrypoint-loader/",
+    "to": "/reference/react-relay/useEntryPointLoader"
+  },
+  {
+    "from": "/docs/api-reference/relay-runtime/relay-environment/",
+    "to": "/reference/relay-runtime/Environment"
+  },
+  {
+    "from": "/docs/next/api-reference/relay-runtime/relay-environment/",
+    "to": "/reference/relay-runtime/Environment"
+  },
+  {
+    "from": "/docs/api-reference/store/",
+    "to": "/reference/relay-runtime/Store"
+  },
+  {
+    "from": "/docs/next/api-reference/store/",
+    "to": "/reference/relay-runtime/Store"
+  },
+  {
+    "from": "/docs/api-reference/commit-mutation/",
+    "to": "/reference/relay-runtime/commitMutation"
+  },
+  {
+    "from": "/docs/next/api-reference/commit-mutation/",
+    "to": "/reference/relay-runtime/commitMutation"
+  },
+  {
+    "from": "/docs/api-reference/fetch-query/",
+    "to": "/reference/relay-runtime/fetchQuery"
+  },
+  {
+    "from": "/docs/next/api-reference/fetch-query/",
+    "to": "/reference/relay-runtime/fetchQuery"
+  },
+  {
+    "from": "/docs/api-reference/request-subscription/",
+    "to": "/reference/relay-runtime/requestSubscription"
+  },
+  {
+    "from": "/docs/next/api-reference/request-subscription/",
+    "to": "/reference/relay-runtime/requestSubscription"
+  },
+  {
+    "from": "/docs/api-reference/observe-fragment/",
+    "to": "/reference/relay-runtime/observeFragment"
+  },
+  {
+    "from": "/docs/next/api-reference/observe-fragment/",
+    "to": "/reference/relay-runtime/observeFragment"
+  },
+  {
+    "from": "/docs/api-reference/wait-for-fragment-data/",
+    "to": "/reference/relay-runtime/waitForFragmentData"
+  },
+  {
+    "from": "/docs/next/api-reference/wait-for-fragment-data/",
+    "to": "/reference/relay-runtime/waitForFragmentData"
+  },
+  {
+    "from": "/docs/api-reference/runtime-config/",
+    "to": "/reference/relay-runtime/configuration"
+  },
+  {
+    "from": "/docs/next/api-reference/runtime-config/",
+    "to": "/reference/relay-runtime/configuration"
+  },
+  {
+    "from": "/docs/api-reference/field-logger/",
+    "to": "/reference/relay-runtime/field-logger"
+  },
+  {
+    "from": "/docs/next/api-reference/field-logger/",
+    "to": "/reference/relay-runtime/field-logger"
+  },
+  {
+    "from": "/docs/api-reference/relay-resolvers/docblock-format/",
+    "to": "/reference/relay-resolvers/docblock-format"
+  },
+  {
+    "from": "/docs/next/api-reference/relay-resolvers/docblock-format/",
+    "to": "/reference/relay-resolvers/docblock-format"
+  },
+  {
+    "from": "/docs/api-reference/relay-resolvers/runtime-functions/",
+    "to": "/reference/relay-resolvers/runtime-functions"
+  },
+  {
+    "from": "/docs/next/api-reference/relay-resolvers/runtime-functions/",
+    "to": "/reference/relay-resolvers/runtime-functions"
+  },
+  {
+    "from": "/docs/api-reference/graphql-and-directives/",
+    "to": "/reference/graphql/directives"
+  },
+  {
+    "from": "/docs/next/api-reference/graphql-and-directives/",
+    "to": "/reference/graphql/directives"
+  },
+  {
+    "from": "/docs/glossary/",
+    "to": "/reference/glossary"
+  },
+  {
+    "from": "/docs/next/glossary/",
+    "to": "/reference/glossary"
+  },
+  {
+    "from": "/docs/principles-and-architecture/thinking-in-graphql/",
+    "to": "/learn/thinking-in-relay"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/thinking-in-graphql/",
+    "to": "/learn/thinking-in-relay"
+  },
+  {
+    "from": "/docs/principles-and-architecture/thinking-in-relay/",
+    "to": "/learn/thinking-in-relay"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/thinking-in-relay/",
+    "to": "/learn/thinking-in-relay"
+  },
+  {
+    "from": "/docs/principles-and-architecture/architecture-overview/",
+    "to": "/learn/under-the-hood/architecture-overview"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/architecture-overview/",
+    "to": "/learn/under-the-hood/architecture-overview"
+  },
+  {
+    "from": "/docs/principles-and-architecture/compiler-architecture/",
+    "to": "/learn/under-the-hood/compiler-architecture"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/compiler-architecture/",
+    "to": "/learn/under-the-hood/compiler-architecture"
+  },
+  {
+    "from": "/docs/principles-and-architecture/runtime-architecture/",
+    "to": "/learn/under-the-hood/runtime-architecture"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/runtime-architecture/",
+    "to": "/learn/under-the-hood/runtime-architecture"
+  },
+  {
+    "from": "/docs/principles-and-architecture/videos/",
+    "to": "/community/videos"
+  },
+  {
+    "from": "/docs/next/principles-and-architecture/videos/",
+    "to": "/community/videos"
+  },
+  {
+    "from": "/docs/debugging/relay-devtools/",
+    "to": "/learn/setup/devtools"
+  },
+  {
+    "from": "/docs/next/debugging/relay-devtools/",
+    "to": "/learn/setup/devtools"
+  },
+  {
+    "from": "/docs/debugging/why-null/",
+    "to": "/learn/debugging/why-is-my-field-null"
+  },
+  {
+    "from": "/docs/next/debugging/why-null/",
+    "to": "/learn/debugging/why-is-my-field-null"
+  },
+  {
+    "from": "/docs/debugging/inconsistent-typename-error/",
+    "to": "/learn/debugging/inconsistent-typename"
+  },
+  {
+    "from": "/docs/next/debugging/inconsistent-typename-error/",
+    "to": "/learn/debugging/inconsistent-typename"
+  },
+  {
+    "from": "/docs/debugging/disallowed-id-types-error/",
+    "to": "/learn/debugging/disallowed-id-types"
+  },
+  {
+    "from": "/docs/next/debugging/disallowed-id-types-error/",
+    "to": "/learn/debugging/disallowed-id-types"
+  },
+  {
+    "from": "/docs/debugging/declarative-mutation-directives/",
+    "to": "/learn/debugging/declarative-mutation-directives"
+  },
+  {
+    "from": "/docs/next/debugging/declarative-mutation-directives/",
+    "to": "/learn/debugging/declarative-mutation-directives"
+  },
+  {
+    "from": "/docs/error-reference/unknown-field/",
+    "to": "/learn/debugging/unknown-field"
+  },
+  {
+    "from": "/docs/next/error-reference/unknown-field/",
+    "to": "/learn/debugging/unknown-field"
+  },
+  {
+    "from": "/docs/community-learning-resources/",
+    "to": "/community/learning-resources"
+  },
+  {
+    "from": "/docs/next/community-learning-resources/",
+    "to": "/community/learning-resources"
+  },
+  {
+    "from": "/help/",
+    "to": "/community/help"
+  },
+  {
+    "from": "/users/",
+    "to": "/community/showcase"
+  },
+  {
+    "from": "/versions/",
+    "to": "/community/versions"
+  },
+  {
+    "from": "/docs/guided-tour/",
+    "to": "/learn/fetching-data"
+  },
+  {
+    "from": "/learn/thinking-in-graphql/",
+    "to": "/learn/thinking-in-relay"
+  },
+  {
+    "from": "/learn/misc/document-comparison/",
+    "to": "/learn/advanced/document-comparison"
+  },
+  {
+    "from": "/learn/misc/declarative-mutation-directives/",
+    "to": "/learn/debugging/declarative-mutation-directives"
+  },
+  {
+    "from": "/learn/misc/",
+    "to": "/learn"
+  }
+]

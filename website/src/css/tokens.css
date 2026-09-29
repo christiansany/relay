@@ -1,0 +1,409 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ *
+ * Design tokens for relay.dev.
+ *
+ * The values reproduce react.dev's design system (typography, neutral
+ * palette, spacing, surfaces) with Relay orange as the only brand hue.
+ * `--rd-*` tokens are the source of truth; they are mapped onto Infima's
+ * `--ifm-*` variables below so every Docusaurus theme component picks them
+ * up. See src/css/README.md for the full table.
+ */
+
+:root {
+  /* ---------- Fonts ---------- */
+  --rd-font-text: 'Inter Variable', 'Inter', -apple-system, ui-sans-serif,
+    system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol';
+  --rd-font-display: var(--rd-font-text);
+  --rd-font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+  /* ---------- Type scale (react.dev live values) ---------- */
+  --rd-font-size-base: 17px;
+  --rd-line-height-base: 30px;
+  --rd-font-size-intro: 20px;
+  --rd-line-height-intro: 32.5px;
+  --rd-font-size-small: 15px;
+  --rd-font-size-xs: 13px;
+  --rd-h1-size: 40px;
+  --rd-h1-line-height: 50px;
+  --rd-h2-size: 28px;
+  --rd-h2-line-height: 40px;
+  --rd-h3-size: 24px;
+  --rd-h3-line-height: 36px;
+  --rd-h4-size: 20px;
+  --rd-h4-line-height: 36px;
+  --rd-h5-size: 17px;
+  --rd-h5-line-height: 36px;
+  --rd-code-font-size: 16px;
+  --rd-code-line-height: 24px;
+  --rd-inline-code-font-size: calc(1em - 10%);
+
+  /* ---------- Neutral ramp (react.dev gray-*) ---------- */
+  --rd-gray-95: #16181d;
+  --rd-gray-90: #23272f;
+  --rd-gray-80: #343a46;
+  --rd-gray-70: #404756;
+  --rd-gray-60: #4e5769;
+  --rd-gray-50: #5e687e;
+  --rd-gray-40: #78839b;
+  --rd-gray-30: #99a1b3;
+  --rd-gray-20: #bcc1cd;
+  --rd-gray-15: #d0d3dc;
+  --rd-gray-10: #ebecf0;
+  --rd-gray-5: #f6f7f9;
+
+  /* ---------- Brand ramp (Relay orange) ---------- */
+  --rd-orange-80: #6b2f00;
+  --rd-orange-70: #8f3f00;
+  --rd-orange-60: #b04d00;
+  --rd-orange-50: #c25500;
+  --rd-orange-40: #f26b00;
+  --rd-orange-30: #ff8c42;
+  --rd-orange-20: #ffb27a;
+  --rd-orange-10: #ffd9bd;
+  --rd-orange-5: #fef0e6;
+
+  /* ---------- Semantic accent ramps (kept neutral, not branded) ---------- */
+  --rd-yellow-60: #b65700;
+  --rd-yellow-50: #c76a15;
+  --rd-yellow-40: #db7d27;
+  --rd-yellow-30: #fabd62;
+  --rd-yellow-10: #fde7c7;
+  --rd-yellow-5: #fef5e7;
+  --rd-purple-60: #2b3491;
+  --rd-purple-50: #575fb7;
+  --rd-purple-40: #6b75db;
+  --rd-purple-30: #8891ec;
+  --rd-purple-10: #e7e9fb;
+  --rd-purple-5: #f3f4fd;
+  --rd-green-60: #2b6e62;
+  --rd-green-50: #388f7f;
+  --rd-green-40: #44ac99;
+  --rd-green-30: #7fccbf;
+  --rd-green-10: #e5f5f2;
+  --rd-green-5: #f4fbf9;
+  --rd-red-60: #712d28;
+  --rd-red-50: #a6423a;
+  --rd-red-40: #c1554d;
+  --rd-red-30: #d07d77;
+  --rd-red-10: #f2dbd9;
+  --rd-red-5: #faf1f0;
+  --rd-blue-60: #045975;
+  --rd-blue-50: #087ea4;
+  --rd-blue-40: #149eca;
+  --rd-blue-30: #58c4dc;
+  --rd-blue-10: #e6f7ff;
+
+  /* ---------- Semantic tokens (light) ---------- */
+  --rd-color-primary: var(--rd-gray-90); /* headings, strong text */
+  --rd-color-secondary: var(--rd-gray-70); /* body text */
+  --rd-color-tertiary: var(--rd-gray-50); /* muted labels */
+  --rd-color-brand: var(--rd-orange-40);
+  --rd-color-link: var(--rd-orange-50); /* AA on white */
+  --rd-color-link-hover: var(--rd-orange-60);
+  --rd-color-highlight: var(--rd-orange-5); /* active sidebar / toc */
+  --rd-color-highlight-strong: var(--rd-orange-10);
+  --rd-color-wash: #ffffff; /* page background */
+  --rd-color-card: var(--rd-gray-5);
+  --rd-color-border: var(--rd-gray-10);
+  --rd-color-secondary-button: var(--rd-gray-10);
+  --rd-color-code-bg: #ffffff;
+  --rd-color-inline-code-bg: rgba(153, 161, 179, 0.1);
+  --rd-color-code-highlight: #fffbdd;
+  --rd-color-selection: var(--rd-orange-10);
+  --rd-color-console-bg: rgba(153, 161, 179, 0.1);
+  --rd-color-console-text: var(--rd-red-50);
+
+  /* Callouts */
+  --rd-callout-note-bg: var(--rd-green-5);
+  --rd-callout-note-fg: var(--rd-green-60);
+  --rd-callout-pitfall-bg: var(--rd-yellow-5);
+  --rd-callout-pitfall-fg: var(--rd-yellow-50);
+  --rd-callout-deprecated-bg: var(--rd-red-5);
+  --rd-callout-deprecated-fg: var(--rd-red-50);
+  --rd-callout-canary-bg: var(--rd-gray-5);
+  --rd-callout-canary-fg: var(--rd-gray-60);
+  --rd-callout-major-bg: var(--rd-orange-5);
+  --rd-callout-major-fg: var(--rd-orange-50);
+
+  /* Nav / chrome */
+  --rd-nav-height: 64px;
+  --rd-nav-bg: rgba(255, 255, 255, 0.9);
+  --rd-nav-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.1);
+  --rd-sidebar-width: 320px;
+  --rd-toc-width: 320px;
+  --rd-content-max-width: 1280px;
+  --rd-prose-max-width: 53rem; /* react.dev: max-w-4xl (56rem) minus 3rem start padding = 848px */
+  --rd-gutter: 20px;
+  --rd-gutter-lg: 48px;
+  --rd-scroll-margin: calc(var(--rd-nav-height) + 20px);
+
+  /* Surfaces */
+  --rd-radius-card: 16px;
+  --rd-radius-md: 8px;
+  --rd-radius-sm: 6px;
+  --rd-radius-pill: 9999px;
+  --rd-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --rd-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --rd-shadow-inner-border: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+  /* react.dev `shadow-lg` on code cards; used unchanged in dark mode */
+  --rd-shadow-code: 0 0.8px 2px rgba(0, 0, 0, 0.032),
+    0 2.7px 6.7px rgba(0, 0, 0, 0.048), 0 12px 30px rgba(0, 0, 0, 0.08);
+  --rd-transition: 150ms ease;
+
+  /* ---------- Infima mapping ---------- */
+  --ifm-font-family-base: var(--rd-font-text);
+  --ifm-heading-font-family: var(--rd-font-display);
+  --ifm-font-family-monospace: var(--rd-font-mono);
+  --ifm-font-size-base: var(--rd-font-size-base);
+  --ifm-line-height-base: 1.7647; /* 30 / 17 */
+  --ifm-font-weight-base: 400;
+  --ifm-font-weight-semibold: 500;
+  --ifm-font-weight-bold: 700;
+  --ifm-heading-font-weight: 700;
+  --ifm-heading-color: var(--rd-color-primary);
+  --ifm-font-color-base: var(--rd-color-secondary);
+  --ifm-font-color-secondary: var(--rd-color-tertiary);
+  --ifm-h1-font-size: var(--rd-h1-size);
+  --ifm-h2-font-size: var(--rd-h2-size);
+  --ifm-h3-font-size: var(--rd-h3-size);
+  --ifm-h4-font-size: var(--rd-h4-size);
+  --ifm-h5-font-size: var(--rd-h5-size);
+  --ifm-h6-font-size: var(--rd-font-size-small);
+  --ifm-heading-margin-top: 24px;
+  --ifm-heading-margin-bottom: 24px;
+  --ifm-paragraph-margin-bottom: 16px;
+  --ifm-list-item-margin: 4px;
+  --ifm-list-margin: 12px;
+  --ifm-list-left-padding: 1.5rem;
+
+  --ifm-color-primary: var(--rd-orange-40);
+  --ifm-color-primary-dark: #da6000;
+  --ifm-color-primary-darker: #ce5b00;
+  --ifm-color-primary-darkest: #a94b00;
+  --ifm-color-primary-light: #ff770b;
+  --ifm-color-primary-lighter: #ff7e17;
+  --ifm-color-primary-lightest: #ff923c;
+  --ifm-color-primary-contrast-background: var(--rd-orange-5);
+  --ifm-color-primary-contrast-foreground: var(--rd-orange-70);
+
+  --ifm-color-secondary: var(--rd-color-secondary-button);
+  --ifm-color-success: var(--rd-green-50);
+  --ifm-color-info: var(--rd-gray-50);
+  --ifm-color-warning: var(--rd-yellow-50);
+  --ifm-color-danger: var(--rd-red-50);
+
+  --ifm-color-emphasis-0: #ffffff;
+  --ifm-color-emphasis-100: var(--rd-gray-5);
+  --ifm-color-emphasis-200: var(--rd-gray-10);
+  --ifm-color-emphasis-300: var(--rd-gray-15);
+  --ifm-color-emphasis-400: var(--rd-gray-20);
+  --ifm-color-emphasis-500: var(--rd-gray-30);
+  --ifm-color-emphasis-600: var(--rd-gray-50);
+  --ifm-color-emphasis-700: var(--rd-gray-60);
+  --ifm-color-emphasis-800: var(--rd-gray-70);
+  --ifm-color-emphasis-900: var(--rd-gray-90);
+  --ifm-color-emphasis-1000: var(--rd-gray-95);
+
+  --ifm-background-color: var(--rd-color-wash);
+  --ifm-background-surface-color: var(--rd-color-card);
+  --ifm-card-background-color: var(--rd-color-card);
+  --ifm-hover-overlay: rgba(35, 39, 47, 0.05);
+  --ifm-color-content: var(--rd-color-secondary);
+  --ifm-color-content-secondary: var(--rd-color-tertiary);
+
+  --ifm-link-color: var(--rd-color-link);
+  --ifm-link-hover-color: var(--rd-color-link-hover);
+  --ifm-link-decoration: none;
+  --ifm-link-hover-decoration: underline;
+
+  --ifm-global-radius: var(--rd-radius-md);
+  --ifm-global-shadow-lw: var(--rd-shadow-inner-border);
+  --ifm-global-shadow-md: var(--rd-shadow-card);
+  --ifm-global-shadow-tl: var(--rd-shadow-lg);
+  --ifm-card-border-radius: var(--rd-radius-card);
+  --ifm-button-border-radius: var(--rd-radius-pill);
+  --ifm-button-font-weight: 700;
+  --ifm-button-padding-vertical: 10px;
+  --ifm-button-padding-horizontal: 20px;
+
+  --ifm-navbar-height: var(--rd-nav-height);
+  --ifm-navbar-background-color: var(--rd-nav-bg);
+  --ifm-navbar-shadow: none;
+  --ifm-navbar-padding-horizontal: 16px;
+  --ifm-navbar-link-color: var(--rd-color-secondary);
+  --ifm-navbar-link-hover-color: var(--rd-color-primary);
+  --ifm-navbar-search-input-background-color: rgba(153, 161, 179, 0.2);
+  --ifm-navbar-search-input-color: var(--rd-color-secondary);
+  --ifm-navbar-search-input-placeholder-color: var(--rd-color-tertiary);
+
+  --doc-sidebar-width: var(--rd-sidebar-width);
+  --doc-sidebar-hidden-width: 30px;
+  --ifm-menu-color: var(--rd-color-secondary);
+  --ifm-menu-color-active: var(--rd-color-link);
+  --ifm-menu-color-background-active: var(--rd-color-highlight);
+  --ifm-menu-color-background-hover: var(--ifm-hover-overlay);
+  --ifm-menu-link-padding-vertical: 8px;
+  --ifm-menu-link-padding-horizontal: 12px;
+  --ifm-menu-link-sublist-icon: none;
+
+  --ifm-toc-border-color: var(--rd-color-border);
+  --ifm-toc-link-color: var(--rd-color-secondary);
+  --ifm-toc-padding-vertical: 6px;
+  --ifm-toc-padding-horizontal: 12px;
+
+  --ifm-code-font-size: var(--rd-inline-code-font-size);
+  --ifm-code-background: var(--rd-color-inline-code-bg);
+  --ifm-code-border-radius: var(--rd-radius-sm);
+  --ifm-code-padding-vertical: 1px;
+  --ifm-code-padding-horizontal: 4px;
+  --ifm-pre-background: var(--rd-color-code-bg);
+  --ifm-pre-border-radius: var(--rd-radius-card);
+  --ifm-pre-color: #24292e;
+  --ifm-pre-line-height: var(--rd-code-line-height);
+  --ifm-pre-padding: 16px 24px;
+  --docusaurus-highlighted-code-line-bg: var(--rd-color-code-highlight);
+
+  --ifm-alert-border-radius: var(--rd-radius-card);
+  --ifm-alert-border-width: 0;
+  --ifm-alert-border-left-width: 0;
+  --ifm-alert-padding-vertical: 24px;
+  --ifm-alert-padding-horizontal: 32px;
+  --ifm-alert-shadow: none;
+
+  --ifm-blockquote-border-left-width: 0;
+  --ifm-blockquote-padding-vertical: 16px;
+  --ifm-blockquote-padding-horizontal: 32px;
+  --ifm-blockquote-color: var(--rd-color-secondary);
+
+  --ifm-table-border-color: var(--rd-color-border);
+  --ifm-table-head-background: transparent;
+  --ifm-table-stripe-background: transparent;
+  --ifm-table-cell-padding: 12px;
+  --ifm-table-border-width: 1px;
+  --ifm-hr-border-color: var(--rd-color-border);
+  --ifm-hr-margin-vertical: 24px;
+
+  --ifm-container-width: var(--rd-content-max-width);
+  --ifm-container-width-xl: var(--rd-content-max-width);
+  --ifm-spacing-horizontal: var(--rd-gutter);
+
+  --ifm-footer-background-color: var(--rd-color-wash);
+  --ifm-footer-color: var(--rd-color-secondary);
+  --ifm-footer-link-color: var(--rd-color-secondary);
+  --ifm-footer-link-hover-color: var(--rd-color-primary);
+  --ifm-footer-title-color: var(--rd-color-primary);
+
+  --ifm-breadcrumb-color-active: var(--rd-color-link);
+  --ifm-breadcrumb-item-background-active: transparent;
+  --ifm-breadcrumb-separator-filter: none;
+
+  --ifm-tabs-color-active: var(--rd-color-link);
+  --ifm-tabs-color-active-border: var(--rd-color-link);
+  --ifm-tabs-padding-vertical: 8px;
+  --ifm-tabs-padding-horizontal: 16px;
+
+  --ifm-scrollbar-track-background-color: transparent;
+  --ifm-scrollbar-thumb-background-color: var(--rd-gray-20);
+  --ifm-scrollbar-thumb-hover-background-color: var(--rd-gray-30);
+
+  --docsearch-primary-color: var(--rd-color-link);
+  --docsearch-highlight-color: var(--rd-color-link);
+  --docsearch-modal-background: var(--rd-color-wash);
+  --docsearch-searchbox-background: var(--rd-color-card);
+  --docsearch-searchbox-focus-background: var(--rd-color-wash);
+  --docsearch-hit-background: var(--rd-color-card);
+  --docsearch-hit-color: var(--rd-color-secondary);
+  --docsearch-footer-background: var(--rd-color-wash);
+  --docsearch-modal-shadow: var(--rd-nav-shadow);
+  --docsearch-hit-shadow: none;
+  --docsearch-key-gradient: var(--rd-color-card);
+  --docsearch-key-shadow: none;
+  --docsearch-muted-color: var(--rd-color-tertiary);
+  --docsearch-text-color: var(--rd-color-primary);
+  --docsearch-container-background: rgba(35, 39, 47, 0.6);
+  --docsearch-footer-shadow: inset 0 1px 0 0 var(--rd-color-border);
+
+  color-scheme: light;
+}
+
+/* ---------- Dark theme ---------- */
+html[data-theme='dark'] {
+  --rd-color-primary: var(--rd-gray-5);
+  --rd-color-secondary: var(--rd-gray-10);
+  --rd-color-tertiary: var(--rd-gray-30);
+  --rd-color-brand: var(--rd-orange-30);
+  --rd-color-link: var(--rd-orange-30); /* 7:1 on #23272F */
+  --rd-color-link-hover: var(--rd-orange-20);
+  --rd-color-highlight: rgba(242, 107, 0, 0.12);
+  --rd-color-highlight-strong: rgba(242, 107, 0, 0.24);
+  --rd-color-wash: var(--rd-gray-90);
+  --rd-color-card: var(--rd-gray-80);
+  --rd-color-border: var(--rd-gray-80);
+  --rd-color-secondary-button: var(--rd-gray-70);
+  --rd-color-code-bg: var(--rd-gray-95);
+  --rd-color-inline-code-bg: rgba(153, 161, 179, 0.1);
+  --rd-color-code-highlight: rgba(255, 251, 221, 0.1);
+  --rd-color-selection: rgba(242, 107, 0, 0.35);
+  --rd-color-console-bg: rgba(153, 161, 179, 0.1);
+  --rd-color-console-text: var(--rd-red-30);
+  --rd-nav-bg: rgba(35, 39, 47, 0.95);
+  --rd-nav-shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.08);
+  --rd-shadow-card: none;
+  --rd-shadow-lg: none;
+  --rd-shadow-inner-border: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+
+  --rd-callout-note-bg: rgba(43, 110, 98, 0.2);
+  --rd-callout-note-fg: var(--rd-green-40);
+  --rd-callout-pitfall-bg: rgba(182, 87, 0, 0.2);
+  --rd-callout-pitfall-fg: var(--rd-yellow-40);
+  --rd-callout-deprecated-bg: rgba(113, 45, 40, 0.2);
+  --rd-callout-deprecated-fg: var(--rd-red-40);
+  --rd-callout-canary-bg: rgba(78, 87, 105, 0.2);
+  --rd-callout-canary-fg: var(--rd-gray-30);
+  --rd-callout-major-bg: rgba(242, 107, 0, 0.15);
+  --rd-callout-major-fg: var(--rd-orange-30);
+
+  --ifm-color-primary: var(--rd-orange-30);
+  --ifm-color-primary-dark: #ff7a24;
+  --ifm-color-primary-darker: #ff7014;
+  --ifm-color-primary-darkest: #eb5d00;
+  --ifm-color-primary-light: #ff9e60;
+  --ifm-color-primary-lighter: #ffa770;
+  --ifm-color-primary-lightest: #ffc19a;
+  --ifm-color-primary-contrast-background: rgba(242, 107, 0, 0.15);
+  --ifm-color-primary-contrast-foreground: var(--rd-orange-10);
+
+  --ifm-color-emphasis-0: var(--rd-gray-95);
+  --ifm-color-emphasis-100: var(--rd-gray-90);
+  --ifm-color-emphasis-200: var(--rd-gray-80);
+  --ifm-color-emphasis-300: var(--rd-gray-70);
+  --ifm-color-emphasis-400: var(--rd-gray-60);
+  --ifm-color-emphasis-500: var(--rd-gray-50);
+  --ifm-color-emphasis-600: var(--rd-gray-30);
+  --ifm-color-emphasis-700: var(--rd-gray-20);
+  --ifm-color-emphasis-800: var(--rd-gray-10);
+  --ifm-color-emphasis-900: var(--rd-gray-5);
+  --ifm-color-emphasis-1000: #ffffff;
+
+  --ifm-hover-overlay: rgba(246, 247, 249, 0.05);
+  --ifm-pre-color: #ffffff;
+  --ifm-navbar-search-input-background-color: rgba(153, 161, 179, 0.15);
+  --docsearch-container-background: rgba(0, 0, 0, 0.7);
+  --docsearch-searchbox-background: var(--rd-gray-95);
+  --docsearch-searchbox-focus-background: var(--rd-gray-95);
+  --docsearch-hit-background: var(--rd-gray-80);
+  --docsearch-key-gradient: var(--rd-gray-80);
+  --docsearch-modal-background: var(--rd-gray-90);
+  --docsearch-footer-background: var(--rd-gray-90);
+
+  color-scheme: dark;
+}

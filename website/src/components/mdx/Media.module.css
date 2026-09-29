@@ -1,0 +1,114 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.diagram {
+  margin: 32px 0;
+  text-align: center;
+}
+.diagram img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+}
+.dark {
+  display: none;
+}
+html[data-theme='dark'] .light {
+  display: none;
+}
+html[data-theme='dark'] .dark {
+  display: inline;
+}
+.caption {
+  margin-top: 12px;
+  font-size: var(--rd-font-size-small);
+  line-height: 1.5;
+  color: var(--rd-color-tertiary);
+}
+.diagramGroup {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin: 32px 0;
+}
+.diagramGroup .diagram {
+  margin: 0;
+  flex: 1 1 260px;
+}
+.illustration {
+  margin: 64px auto;
+  text-align: center;
+  position: relative;
+}
+.illustration img {
+  max-height: 300px;
+  max-width: 100%;
+  border-radius: var(--rd-radius-md);
+}
+.credit {
+  display: block;
+  margin-top: 8px;
+  font-size: var(--rd-font-size-xs);
+  color: var(--rd-color-tertiary);
+}
+.illustrationBlock {
+  margin: 64px 0;
+}
+.illustrationTitle {
+  text-align: center;
+}
+.illustrationList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.illustrationItem {
+  flex: 1 1 220px;
+  background: var(--rd-color-card);
+  border-radius: var(--rd-radius-card);
+  padding: 16px;
+  margin: 0;
+}
+.illustrationItem .illustration {
+  margin: 0;
+}
+.sequential {
+  counter-reset: step;
+}
+.sequential .illustrationItem::before {
+  counter-increment: step;
+  content: counter(step);
+  display: block;
+  font-weight: 700;
+  color: var(--rd-color-tertiary);
+  margin-bottom: 8px;
+}
+.video {
+  position: relative;
+  height: 0;
+  padding-top: 56.25%;
+  overflow: hidden;
+  border-radius: var(--rd-radius-card);
+  margin: 24px 0;
+  background: var(--rd-color-card);
+}
+.video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.image {
+  max-width: 100%;
+  border-radius: var(--rd-radius-md);
+}

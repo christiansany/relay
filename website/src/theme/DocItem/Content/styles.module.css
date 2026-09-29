@@ -1,0 +1,42 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.title {
+  margin: 0;
+  flex: 1;
+}
+.badges {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: 12px;
+  vertical-align: middle;
+}
+.badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.copy {
+  flex: 0 0 auto;
+  margin-top: 8px;
+  white-space: nowrap;
+}
+@media (max-width: 639px) {
+  .header {
+    flex-direction: column;
+  }
+  .copy {
+    margin-top: 0;
+  }
+}

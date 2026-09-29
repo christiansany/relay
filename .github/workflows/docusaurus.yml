@@ -9,6 +9,13 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    paths:
+      - 'website/**'
+      - 'packages/react-relay/index.js'
+      - 'packages/relay-runtime/index.js'
+      - 'packages/relay-runtime/util/RelayFeatureFlags.js'
+      - 'compiler/crates/relay-compiler/relay-compiler-config-schema.json'
 
 permissions:
   contents: write
@@ -71,14 +78,29 @@ jobs:
         run: yarn link
         working-directory: tmp/compiler-playground-package
 
-      - name: Install and Build
+      - name: Install
         run: |
           yarn
           yarn link relay-compiler-playground
-          yarn build
+        working-directory: website/
+
+      - name: Check generated tables
+        run: |
+          yarn gen:reference
+          yarn gen:directives
+          git diff --exit-code -- src/components/reference || (echo "Generated reference tables are stale: run yarn gen:reference && yarn gen:directives" && exit 1)
+        working-directory: website/
+
+      - name: Verify runnable examples
+        run: yarn examples:verify
+        working-directory: website/
+
+      - name: Build
+        run: yarn build
         working-directory: website/
 
       - name: Deploy
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages

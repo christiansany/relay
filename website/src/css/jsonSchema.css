@@ -4,23 +4,60 @@
  * This source code is licensed under the MIT license found in the
  * LICENSE file in the root directory of this source tree.
  *
- * @format
+ * Styles for the generated compiler-config reference
+ * (src/compiler-config/CompilerConfig.js).
  */
 
-.json-schema { font-family: monospace; font-size: 13px; max-width: 750px; }
-.json-schema h1, .json-schema h2 { font-size: 1.5em; border-bottom: 2px solid #ccc; margin-top: 2em; }
-.json-schema details { margin-left: 1em; }
-.json-schema summary { font-weight: bold; cursor: pointer; font-size: 13px;}
-.json-schema .property { margin-left: 2em; }
-.json-schema .inline-property { margin-left: 2em; }
-.json-schema .type { color: #0074d9; }
-.json-schema code { background: #eee; padding: 0 0.2em; border-radius: 3px; }
-.json-schema .description { color: var(--ifm-color-emphasis-600); font-size: 0.9em; margin-top: 1em; }
-.json-schema .default { color: var(--ifm-color-emphasis-600); }
-/**
- * Needed to ensure anchor links don't get hidden under the top banner.
- * Copied from .anchorWithStickyNavbar_node_modules-\@docusaurus-theme-classic-lib-theme-Heading-styles-module
- */
+.json-schema {
+  font-family: var(--rd-font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: none;
+}
+.json-schema h1,
+.json-schema h2 {
+  font-family: var(--rd-font-display);
+  font-size: var(--rd-h3-size);
+  line-height: var(--rd-h3-line-height);
+  border-bottom: 1px solid var(--rd-color-border);
+  padding-bottom: 8px;
+  margin-top: 40px;
+}
+.json-schema details {
+  margin: 8px 0 8px 1em;
+  padding: 8px 16px;
+  background: var(--rd-color-card);
+  border-radius: var(--rd-radius-md);
+  box-shadow: none;
+}
+.json-schema summary {
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--rd-color-primary);
+}
+.json-schema .property,
+.json-schema .inline-property {
+  margin-left: 2em;
+}
+.json-schema .type {
+  color: var(--rd-color-link);
+}
+.json-schema code {
+  background: var(--rd-color-inline-code-bg);
+  padding: 0 0.25em;
+  border-radius: var(--rd-radius-sm);
+  font-size: inherit;
+}
+.json-schema .description {
+  color: var(--rd-color-secondary);
+  font-family: var(--rd-font-text);
+  font-size: var(--rd-font-size-small);
+  margin-top: 8px;
+}
+.json-schema .default {
+  color: var(--rd-color-tertiary);
+}
 .json-schema .definition-title {
-    scroll-margin-top: calc(var(--ifm-navbar-height) + 0.5rem);
+  scroll-margin-top: var(--rd-scroll-margin);
 }

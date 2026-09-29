@@ -1,0 +1,19 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.main {
+  padding: 40px 20px 64px;
+}
+.content {
+  max-width: var(--rd-prose-max-width);
+  margin: 0 auto;
+}
+@media (min-width: 640px) {
+  .main {
+    padding: 48px 48px 80px;
+  }
+}

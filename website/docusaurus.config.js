@@ -15,7 +15,6 @@ const {
   fbContent,
   isInternal,
 } = require('docusaurus-plugin-internaldocs-fb/internal');
-const {themes: prismThemes} = require('prism-react-renderer');
 
 module.exports = {
   title: 'Relay',
@@ -208,6 +207,7 @@ module.exports = {
     ],
   },
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'warn',
   onBrokenMarkdownLinks: 'throw',
   onDuplicateRoutes: 'throw',
   presets: [
@@ -244,14 +244,28 @@ module.exports = {
               label: 'Next 🚧',
             },
           },
+          sidebarCollapsible: true,
+          beforeDefaultRemarkPlugins: [require('./plugins/remark-strip-fb-only')],
         },
-        blog: {},
+        blog: {
+          blogTitle: 'Relay Blog',
+          blogDescription: 'News and deep dives from the Relay team.',
+          postsPerPage: 'ALL',
+          onInlineAuthors: 'ignore',
+          onUntruncatedBlogPosts: 'ignore',
+          feedOptions: {
+            type: 'all',
+            title: 'Relay Blog',
+          },
+        },
         theme: {
           customCss: [
-            './src/css/docusaurus-1.css',
-            './src/css/prism.css',
-            './src/css/customTheme.css',
-            './src/css/custom.css',
+            require.resolve('@fontsource-variable/inter/index.css'),
+            require.resolve('@fontsource/source-code-pro/400.css'),
+            require.resolve('@fontsource/source-code-pro/500.css'),
+            require.resolve('@fontsource/source-code-pro/700.css'),
+            './src/css/tokens.css',
+            './src/css/base.css',
             './src/css/jsonSchema.css',
           ],
         },
@@ -264,8 +278,32 @@ module.exports = {
       },
     ],
   ],
+  clientModules: [require.resolve('./src/clientModules/navbarScroll.js')],
+  headTags: [
+    {
+      tagName: 'link',
+      attributes: {
+        rel: 'alternate',
+        type: 'application/rss+xml',
+        title: 'Relay Blog',
+        href: '/blog/rss.xml',
+      },
+    },
+  ],
   plugins: [
     require.resolve('./plugins/webpack-alias'),
+    require.resolve('./plugins/raw-markdown'),
+    [
+      require.resolve('./plugins/relay-examples'),
+      {
+        path: 'examples',
+        versions: {
+          react: '^18.3.1',
+          relay: require('./node_modules/relay-runtime/package.json').version,
+          graphql: '^16.9.0',
+        },
+      },
+    ],
     [
       '@docusaurus/plugin-client-redirects',
       {
@@ -380,28 +418,34 @@ module.exports = {
   themeConfig: {
     navbar: {
       title: 'Relay',
-      style: 'primary',
+      logo: {
+        alt: 'Relay',
+        src: 'img/relay.svg',
+      },
       hideOnScroll: false,
       items: [
         {
           to: 'docs/',
           label: 'Docs',
-          position: 'left',
+          position: 'right',
+          activeBaseRegex: '^/docs/(?!api-reference/)',
+        },
+        {
+          to: 'docs/api-reference/relay-environment-provider/',
+          label: 'API',
+          position: 'right',
+          activeBaseRegex: '^/docs/(.*/)?api-reference/',
         },
         {
           to: 'blog/',
           label: 'Blog',
-          position: 'left',
+          position: 'right',
+          activeBaseRegex: '^/blog',
         },
         {
           to: '/help',
           label: 'Help',
-          position: 'left',
-        },
-        {
-          href: 'https://github.com/facebook/relay',
-          label: 'GitHub',
-          position: 'left',
+          position: 'right',
         },
         fbContent({
           internal: null,
@@ -421,57 +465,65 @@ module.exports = {
     },
     image: 'img/relay.png',
     footer: {
+      style: 'light',
       links: [
         {
           title: 'Docs',
           items: [
-            {
-              label: 'Introduction',
-              href: '/docs',
-              target: '_self',
-            },
+            {label: 'Introduction', to: '/docs/'},
+            {label: 'Quick Start', to: '/docs/getting-started/quick-start/'},
+            {label: 'Tutorial', to: '/docs/tutorial/intro/'},
+            {label: 'Thinking in Relay', to: '/docs/principles-and-architecture/thinking-in-relay/'},
+          ],
+        },
+        {
+          title: 'API Reference',
+          items: [
+            {label: 'Relay Hooks', to: '/docs/api-reference/relay-environment-provider/'},
+            {label: 'Relay Runtime', to: '/docs/api-reference/relay-runtime/relay-environment/'},
+            {label: 'GraphQL Directives', to: '/docs/api-reference/graphql-and-directives/'},
+            {label: 'Compiler Explorer', to: '/compiler-explorer/'},
           ],
         },
         {
           title: 'Community',
           items: [
-            {
-              label: 'User Showcase',
-              href: '/users',
-              target: '_self',
-            },
+            {label: 'Help', to: '/help'},
+            {label: 'User Showcase', to: '/users'},
+            {label: 'Versions', to: '/versions'},
+            {label: 'Blog', to: '/blog/'},
+          ],
+        },
+        {
+          title: 'More',
+          items: [
+            {label: 'GitHub', href: 'https://github.com/facebook/relay'},
+            {label: 'Discussions', href: 'https://github.com/facebook/relay/discussions'},
+            {label: 'Discord', href: 'https://discord.gg/Kb3SFkUeQt'},
+            {label: 'X (Twitter)', href: 'https://twitter.com/RelayFramework'},
           ],
         },
         {
           title: 'Legal',
           items: [
-            {
-              label: 'Privacy',
-              href: 'https://opensource.facebook.com/legal/privacy/',
-            },
-            {
-              label: 'Terms',
-              href: 'https://opensource.facebook.com/legal/terms/',
-            },
-            {
-              label: 'Data Policy',
-              href: 'https://opensource.facebook.com/legal/data-policy/',
-            },
-            {
-              label: 'Cookie Policy',
-              href: 'https://opensource.facebook.com/legal/cookie-policy/',
-            },
+            {label: 'Privacy', href: 'https://opensource.facebook.com/legal/privacy/'},
+            {label: 'Terms', href: 'https://opensource.facebook.com/legal/terms/'},
+            {label: 'Data Policy', href: 'https://opensource.facebook.com/legal/data-policy/'},
+            {label: 'Cookie Policy', href: 'https://opensource.facebook.com/legal/cookie-policy/'},
           ],
         },
       ],
       logo: {
-        src: 'img/relay.svg',
+        alt: 'Meta Open Source',
+        src: 'img/oss_logo.png',
+        href: 'https://opensource.fb.com',
       },
-      copyright: `Copyright © ${new Date().getFullYear()} Meta Platforms, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Meta Platforms, Inc.`,
     },
     prism: {
-      theme: require('./prismTheme'),
-      darkTheme: prismThemes.dracula,
+      theme: require('./src/css/prismThemeLight'),
+      darkTheme: require('./src/css/prismThemeDark'),
+      additionalLanguages: ['graphql', 'bash', 'json', 'diff', 'typescript', 'tsx', 'jsx'],
       defaultLanguage: 'javascript',
       magicComments: [
         {

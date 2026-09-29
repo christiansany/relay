@@ -8,74 +8,40 @@
  * @oncall relay
  */
 
-import Container from '../core/Container';
-import GridBlock from '../core/GridBlock';
-import Layout from '@theme/Layout';
 import * as React from 'react';
+import StandalonePage from '../components/page/StandalonePage';
 
-class Help extends React.Component {
-  render() {
-    const supportLinks = [
-      {
-        content: (
-          <span>
-            Relay is worked on full-time by Facebook's product infrastructure
-            engineering teams. They're often around and available for questions.
-          </span>
-        ),
-        title: 'Need help?',
-      },
-      {
-        content: (
-          <span>
-            Many members of the community use Stack Overflow to ask questions.
-            Read through the{' '}
-            <a href="https://stackoverflow.com/questions/tagged/relayjs?sort=active">
-              existing questions
-            </a>{' '}
-            tagged with <b>#relayjs</b> or{' '}
-            <a href="https://stackoverflow.com/questions/ask?tags=relayjs">
-              ask your own
-            </a>
-            !
-          </span>
-        ),
-        title: 'Stack Overflow',
-      },
-      {
-        content: (
-          <span>
-            Many developers and users idle in the #relay channel of the{' '}
-            <a href="https://discord.gg/Kb3SFkUeQt">GraphQL Discord server</a>.
-          </span>
-        ),
-        title: 'Discord',
-      },
-      {
-        content: (
-          <span>
-            We are on Twitter as{' '}
-            <a href="https://twitter.com/RelayFramework/">@RelayFramework</a>.
-          </span>
-        ),
-        title: 'Twitter',
-      },
-    ];
-
-    return (
-      <div className="docMainWrapper wrapper">
-        <Container className="mainContainer documentContainer postContainer">
-          <div className="post">
-            <GridBlock contents={supportLinks} />
-          </div>
-        </Container>
-      </div>
-    );
-  }
+export default function Help() {
+  return (
+    <StandalonePage title="Help">
+      <h1>Need help?</h1>
+      <p>
+        Relay is worked on full-time by Facebook's product infrastructure
+        engineering teams. They're often around and available for questions.
+      </p>
+      <h2>Stack Overflow</h2>
+      <p>
+        Many members of the community use Stack Overflow to ask questions. Read
+        through the{' '}
+        <a href="https://stackoverflow.com/questions/tagged/relayjs?sort=active">
+          existing questions
+        </a>{' '}
+        tagged with <b>#relayjs</b> or{' '}
+        <a href="https://stackoverflow.com/questions/ask?tags=relayjs">
+          ask your own
+        </a>
+        !
+      </p>
+      <h2>Discord</h2>
+      <p>
+        Many developers and users idle in the #relay channel of the{' '}
+        <a href="https://discord.gg/Kb3SFkUeQt">GraphQL Discord server</a>.
+      </p>
+      <h2>Twitter</h2>
+      <p>
+        We are on Twitter as{' '}
+        <a href="https://twitter.com/RelayFramework/">@RelayFramework</a>.
+      </p>
+    </StandalonePage>
+  );
 }
-
-export default props => (
-  <Layout>
-    <Help {...props} />
-  </Layout>
-);

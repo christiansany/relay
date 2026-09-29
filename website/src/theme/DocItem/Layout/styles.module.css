@@ -1,0 +1,43 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.row {
+  flex-wrap: nowrap;
+}
+.docItemContainer header + *,
+.docItemContainer article > *:first-child {
+  margin-top: 0;
+}
+.docItemCol {
+  min-width: 0;
+  flex: 1 1 0;
+  max-width: 100% !important;
+}
+.tocMobile {
+  display: block;
+  margin-bottom: 24px;
+}
+.tocDesktop {
+  display: none;
+}
+@media (min-width: 1536px) {
+  .tocMobile {
+    display: none;
+  }
+  .tocDesktop {
+    display: block;
+    flex: 0 0 var(--rd-toc-width);
+    max-width: var(--rd-toc-width);
+    padding-left: 32px;
+  }
+}
+@media print {
+  .tocMobile,
+  .tocDesktop {
+    display: none;
+  }
+}

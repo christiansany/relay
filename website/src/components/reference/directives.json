@@ -1,0 +1,471 @@
+[
+  {
+    "name": "alias",
+    "args": [
+      {
+        "name": "as",
+        "type": "String",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FRAGMENT_SPREAD",
+      "INLINE_FRAGMENT"
+    ],
+    "description": "Exposes a fragment's data as a new field which can be null checked to ensure it matches the parent selection.",
+    "page": "/reference/graphql/alias"
+  },
+  {
+    "name": "appendEdge",
+    "args": [
+      {
+        "name": "connections",
+        "type": "[ID!]!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this edge will be appended to its parent connection.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "appendNode",
+    "args": [
+      {
+        "name": "connections",
+        "type": "[ID!]!",
+        "default": null
+      },
+      {
+        "name": "edgeTypeName",
+        "type": "String!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this node will be appended to its parent connection.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "argumentDefinitions",
+    "args": [],
+    "locations": [
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "Declares the local arguments a fragment accepts. Each argument is an object of the shape `{type: \"TypeString\", defaultValue: ..., provider: \"...\"}`.",
+    "page": "/reference/graphql/argumentDefinitions"
+  },
+  {
+    "name": "arguments",
+    "args": [],
+    "locations": [
+      "FRAGMENT_SPREAD"
+    ],
+    "description": "Passes argument values to a fragment spread, for arguments declared by that fragment with @argumentDefinitions. The argument shape is `name: value` for each fragment variable.",
+    "page": "/reference/graphql/argumentDefinitions"
+  },
+  {
+    "name": "assignable",
+    "args": [],
+    "locations": [
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "Marks a given fragment as assignable.",
+    "page": "/reference/graphql/assignable"
+  },
+  {
+    "name": "catch",
+    "args": [
+      {
+        "name": "to",
+        "type": "CatchFieldTo!",
+        "default": "RESULT"
+      }
+    ],
+    "locations": [
+      "FIELD",
+      "FRAGMENT_DEFINITION",
+      "QUERY",
+      "MUTATION",
+      "INLINE_FRAGMENT"
+    ],
+    "description": "`@catch` is a directive you can add to fields, fragment definitions, queries, mutations, and aliased inline fragments to opt into explicitly handling field errors.",
+    "page": "/reference/graphql/catch"
+  },
+  {
+    "name": "connection",
+    "args": [
+      {
+        "name": "key",
+        "type": "String!",
+        "default": null
+      },
+      {
+        "name": "filters",
+        "type": "[String]",
+        "default": null
+      },
+      {
+        "name": "handler",
+        "type": "String",
+        "default": null
+      },
+      {
+        "name": "dynamicKey_UNSTABLE",
+        "type": "String",
+        "default": null
+      },
+      {
+        "name": "prefetchable_pagination",
+        "type": "Boolean",
+        "default": "false"
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "A directive which declares that a field implements the connection spec.",
+    "page": "/reference/graphql/connection"
+  },
+  {
+    "name": "deleteEdge",
+    "args": [
+      {
+        "name": "connections",
+        "type": "[ID!]!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this edge will be removed from its parent connection.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "deleteRecord",
+    "args": [],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this field will be removed from the store.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "fetchable",
+    "args": [
+      {
+        "name": "field_name",
+        "type": "String",
+        "default": null
+      }
+    ],
+    "locations": [
+      "OBJECT"
+    ],
+    "description": "A server schema directive marking a type as fetchable by a single field, letting the compiler generate fetch_<Type>(<field_name>: ID!): <Type> refetch queries. See @refetchable(preferFetchable: true).",
+    "page": "/reference/graphql/fetchable"
+  },
+  {
+    "name": "inline",
+    "args": [],
+    "locations": [
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "The hooks APIs that Relay exposes allow you to read data from the store only during the render phase. In order to read data from outside of the render phase (or from outside of React), Relay exposes the `@inline` directive. The data from a fragment annotated with `@inline` can be read using `readInlineData`.",
+    "page": "/reference/graphql/inline"
+  },
+  {
+    "name": "match",
+    "args": [
+      {
+        "name": "key",
+        "type": "String",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "A directive that, when used in combination with `@module`, allows users to download specific JS components alongside the rest of the GraphQL payload if the field decorated with [`@match`](https://relay.dev/docs/glossary/#match) has a certain type. See [3D](https://relay.dev/docs/glossary/#3d).",
+    "page": "/reference/graphql/module"
+  },
+  {
+    "name": "module",
+    "args": [
+      {
+        "name": "name",
+        "type": "String!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FRAGMENT_SPREAD"
+    ],
+    "description": "A directive that, when used in combination with [`@match`](https://relay.dev/docs/glossary/#match), allows users to specify which JS components to download if the field decorated with @match has a certain type. See [3D](https://relay.dev/docs/glossary/#3d).",
+    "page": "/reference/graphql/module"
+  },
+  {
+    "name": "no_inline",
+    "args": [
+      {
+        "name": "raw_response_type",
+        "type": "Boolean",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "",
+    "page": "/reference/graphql/no_inline"
+  },
+  {
+    "name": "preloadable",
+    "args": [
+      {
+        "name": "hackPreloader",
+        "type": "Boolean",
+        "default": "false"
+      }
+    ],
+    "locations": [
+      "QUERY"
+    ],
+    "description": "A directive that modifies queries and which causes Relay to generate `$Parameters.js` files and preloadable concrete requests. Required if the query is going to be used as part of an entry point.",
+    "page": "/reference/react-relay/loadQuery"
+  },
+  {
+    "name": "prependEdge",
+    "args": [
+      {
+        "name": "connections",
+        "type": "[ID!]!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this edge will be prepended to its parent connection.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "prependNode",
+    "args": [
+      {
+        "name": "connections",
+        "type": "[ID!]!",
+        "default": null
+      },
+      {
+        "name": "edgeTypeName",
+        "type": "String!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "For use within mutations. After the mutation request is complete, this node will be prepended to its parent connection.",
+    "page": "/reference/graphql/edge-directives"
+  },
+  {
+    "name": "raw_response_type",
+    "args": [],
+    "locations": [
+      "QUERY",
+      "MUTATION",
+      "SUBSCRIPTION"
+    ],
+    "description": "A directive added to queries which tells Relay to generate types that cover the `optimisticResponse` parameter to `commitMutation`.",
+    "page": "/reference/graphql/raw_response_type"
+  },
+  {
+    "name": "refetchable",
+    "args": [
+      {
+        "name": "queryName",
+        "type": "String!",
+        "default": null
+      },
+      {
+        "name": "directives",
+        "type": "[String!]",
+        "default": null
+      },
+      {
+        "name": "preferFetchable",
+        "type": "Boolean",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "For use with [`useRefetchableFragment`](https://relay.dev/docs/api-reference/use-refetchable-fragment/).",
+    "page": "/reference/graphql/refetchable"
+  },
+  {
+    "name": "relay",
+    "args": [
+      {
+        "name": "mask",
+        "type": "Boolean",
+        "default": null
+      },
+      {
+        "name": "plural",
+        "type": "Boolean",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FRAGMENT_DEFINITION",
+      "FRAGMENT_SPREAD"
+    ],
+    "description": "A directive that allows you to turn off Relay's data masking.",
+    "page": "/reference/graphql/relay"
+  },
+  {
+    "name": "relay_test_operation",
+    "args": [
+      {
+        "name": "DO_NOT_USE_use_in_production",
+        "type": "Boolean",
+        "default": "false"
+      },
+      {
+        "name": "emitRawText",
+        "type": "Boolean",
+        "default": "false"
+      }
+    ],
+    "locations": [
+      "QUERY",
+      "MUTATION",
+      "SUBSCRIPTION"
+    ],
+    "description": "",
+    "page": "/reference/graphql/relay_test_operation"
+  },
+  {
+    "name": "required",
+    "args": [
+      {
+        "name": "action",
+        "type": "RequiredFieldAction!",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "`@required` is a directive you can add to fields in your Relay queries to declare how null values should be handled at runtime. You can think of it as saying \"if this field is ever null, its parent field is invalid and should be null\".",
+    "page": "/reference/graphql/required"
+  },
+  {
+    "name": "semanticNonNull",
+    "args": [
+      {
+        "name": "levels",
+        "type": "[Int!]",
+        "default": null
+      }
+    ],
+    "locations": [
+      "FIELD_DEFINITION"
+    ],
+    "description": "A server schema directive (part of the Apollo Nullability working spec) marking a field as non-null in the semantic sense: it is only null when a field error occurs. Relay reads it via @throwOnFieldError / @catch to generate non-null types.",
+    "page": "/reference/graphql/semanticNonNull"
+  },
+  {
+    "name": "stream_connection",
+    "args": [
+      {
+        "name": "key",
+        "type": "String!",
+        "default": null
+      },
+      {
+        "name": "filters",
+        "type": "[String]",
+        "default": null
+      },
+      {
+        "name": "handler",
+        "type": "String",
+        "default": null
+      },
+      {
+        "name": "label",
+        "type": "String",
+        "default": null
+      },
+      {
+        "name": "initial_count",
+        "type": "Int!",
+        "default": null
+      },
+      {
+        "name": "if",
+        "type": "Boolean",
+        "default": "true"
+      },
+      {
+        "name": "use_customized_batch",
+        "type": "Boolean",
+        "default": "false"
+      },
+      {
+        "name": "dynamicKey_UNSTABLE",
+        "type": "String",
+        "default": null
+      },
+      {
+        "name": "prefetchable_pagination",
+        "type": "Boolean",
+        "default": "false"
+      }
+    ],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "",
+    "page": "/reference/graphql/stream"
+  },
+  {
+    "name": "throwOnFieldError",
+    "args": [],
+    "locations": [
+      "QUERY",
+      "MUTATION",
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "A directive added to queries and fragments which causes the Relay client to throw if reading a field that has an error. Relay will also honor the @semanticNonNull directive on fields read from that query or fragment. Emitted types for such fields will be non-null. Requires the `experimental_emit_semantic_nullability_types` typegen configuration to be enabled.",
+    "page": "/reference/graphql/throwOnFieldError"
+  },
+  {
+    "name": "updatable",
+    "args": [],
+    "locations": [
+      "QUERY",
+      "FRAGMENT_DEFINITION"
+    ],
+    "description": "Marks a given query or fragment as updatable.",
+    "page": "/reference/graphql/updatable"
+  },
+  {
+    "name": "waterfall",
+    "args": [],
+    "locations": [
+      "FIELD"
+    ],
+    "description": "Reading this Client Edge field triggers a network roundtrip or \"waterfall\". The consuming component will suspend until that request has been fulfilled.",
+    "page": "/reference/graphql/waterfall"
+  }
+]

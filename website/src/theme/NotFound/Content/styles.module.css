@@ -1,0 +1,32 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 96px 20px;
+  text-align: center;
+}
+.title {
+  margin: 8px 0 16px;
+}
+.text {
+  font-size: var(--rd-font-size-intro);
+  line-height: var(--rd-line-height-intro);
+  margin-bottom: 32px;
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+.hint {
+  margin-top: 32px;
+  color: var(--rd-color-tertiary);
+  font-size: var(--rd-font-size-small);
+}

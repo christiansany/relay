@@ -1,0 +1,129 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.intro {
+  font-size: var(--rd-font-size-intro);
+  line-height: var(--rd-line-height-intro);
+  color: var(--rd-color-primary);
+  margin: 0 0 24px;
+}
+.intro p {
+  margin: 16px 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+.intro > :first-child {
+  margin-top: 0;
+}
+.intro :global(.theme-code-block) {
+  font-size: var(--rd-code-font-size);
+  margin: 24px 0;
+}
+
+.simpleCallout {
+  margin: 32px 0;
+  padding: 32px 32px 16px;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-card);
+  color: var(--rd-color-secondary);
+}
+.simpleCalloutTitle {
+  font-family: var(--rd-font-display);
+  font-size: var(--rd-h3-size);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--rd-color-primary);
+  margin: 0 0 12px;
+}
+.simpleCalloutBody > :first-child {
+  margin-top: 0;
+}
+.simpleCalloutBody > :last-child {
+  margin-bottom: 16px;
+}
+.simpleCalloutBody ul {
+  margin: 0;
+}
+.youWillLearn {
+}
+
+.chapterGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+@media (min-width: 768px) {
+  .chapterGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.learnCard {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 24px;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-wash);
+}
+.learnCardTitle {
+  font-size: var(--rd-h4-size);
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+.learnCardBody {
+  flex: 1;
+  font-size: var(--rd-font-size-small);
+  line-height: 1.6;
+}
+.learnCardBody p {
+  margin: 0 0 8px;
+}
+.learnCardLink {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.recap {
+  margin: 48px 0 32px;
+  padding: 32px;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-card);
+}
+.recapTitle {
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+  font-size: var(--rd-h2-size);
+  line-height: var(--rd-h2-line-height);
+}
+.recapBody > :last-child {
+  margin-bottom: 0;
+}
+
+.learnMore {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 32px 0;
+  padding: 32px;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-card);
+}
+.learnMoreTitle {
+  margin: 0 0 8px;
+  font-size: var(--rd-h3-size);
+  line-height: 1.3;
+}
+.learnMoreBody > :last-child {
+  margin-bottom: 0;
+}
+
+.maxWidth {
+  max-width: var(--rd-prose-max-width);
+}

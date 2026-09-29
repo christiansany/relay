@@ -1,0 +1,37 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.inlineToc {
+  margin: 24px 0 32px;
+  font-size: var(--rd-font-size-small);
+}
+.inlineToc :global(.table-of-contents) {
+  padding: 0;
+  margin: 0;
+}
+.inlineToc :global(.table-of-contents__link) {
+  display: inline;
+  padding: 0;
+  border-radius: 0;
+  color: var(--rd-color-link);
+  font-weight: 500;
+  line-height: 1.8;
+}
+.inlineToc :global(.table-of-contents__link:hover) {
+  background: transparent;
+  text-decoration: underline;
+}
+.inlineToc :global(ul) {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.inlineToc :global(ul ul) {
+  list-style: circle;
+}
+.inlineToc :global(li) {
+  margin: 0;
+}

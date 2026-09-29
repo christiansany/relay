@@ -1,0 +1,15 @@
+{
+  "directives": {
+    "@__clientField": "Compiler-internal, used to implement client-side handle fields. Not user-facing.",
+    "@__relay_shadow_return": "Compiler-internal marker for shadow resolvers, stripped before codegen. Not for use in product code.",
+    "@__debug": "Compiler-internal debug tool for printing queries alongside `debug_transform`.",
+    "@DEPRECATED__relay_ignore_unused_variables_error": "Deprecated internal escape hatch for unused-variable validation.",
+    "@static": "Meta-directive used only to annotate arguments of other directive definitions; never written by application code.",
+    "@RelayOutputType": "Relay Resolvers internal marker for weak client-extension output types, documented on the resolvers guide.",
+    "@relay_resolver": "Compiler-internal marker attached by the `@RelayResolver` docblock transform; the resolvers guide covers the user-facing API.",
+    "@dangerously_unaliased_fixme": "Migration-only escape hatch for the @alias rollout, not for new use — do not document as a first-class directive.",
+    "@exec_time_resolvers": "Meta-internal experimental flag for exec-time resolver evaluation.",
+    "@RelayResolverValue": "Not a directive; a scalar type used as a Relay Resolver return type, documented on the resolvers guide.",
+    "@UNSTABLE_key": "Unstable, Meta-internal: grants read permission in exec-time (S2C) root fragments used by `@exec_time_resolvers`; its shape is expected to change."
+  }
+}

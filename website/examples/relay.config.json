@@ -1,0 +1,8 @@
+{
+  "src": "./",
+  "schema": "./_shared/schema.graphql",
+  "language": "typescript",
+  "excludes": ["**/node_modules/**", "**/__generated__/**", "**/_shared/**"],
+  "eagerEsModules": true,
+  "noFutureProofEnums": true
+}

@@ -1,0 +1,166 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.sandbox {
+  /* react.dev sandpack: editor capped at 406px; panes wrap below 2 x 431px,
+     so in the prose column the preview stacks under the editor */
+  --rd-sandbox-height: 406px;
+  --rd-sandbox-preview-height: 300px;
+  margin: 32px 0;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-wash);
+  box-shadow: var(--rd-shadow-code);
+  overflow: hidden;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 8px 0 4px;
+  background: var(--rd-color-card);
+  border-bottom: 1px solid var(--rd-color-border);
+  min-height: 40px;
+}
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+.tab {
+  border: 0;
+  background: transparent;
+  padding: 10px 12px;
+  font: inherit;
+  font-family: var(--rd-font-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--rd-color-tertiary);
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tab:hover {
+  color: var(--rd-color-primary);
+}
+.tabActive {
+  color: var(--rd-color-link);
+  border-bottom-color: var(--rd-color-link);
+}
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 0 auto;
+}
+.title {
+  font-size: var(--rd-font-size-xs);
+  font-weight: 700;
+  color: var(--rd-color-tertiary);
+  padding: 0 8px;
+  white-space: nowrap;
+}
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  border-radius: var(--rd-radius-sm);
+  padding: 4px 8px;
+  font: inherit;
+  font-size: var(--rd-font-size-xs);
+  font-weight: 700;
+  color: var(--rd-color-secondary);
+  cursor: pointer;
+}
+.action:hover {
+  background: var(--ifm-hover-overlay);
+  color: var(--rd-color-primary);
+}
+.layout {
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--rd-color-border) !important;
+  flex-wrap: wrap;
+  gap: 1px;
+}
+.layout > * {
+  min-width: 431px;
+}
+.editor,
+.preview {
+  flex: 1 1 431px !important;
+}
+.editor {
+  height: var(--rd-sandbox-height) !important;
+  max-height: var(--rd-sandbox-height);
+}
+.preview {
+  height: var(--rd-sandbox-preview-height) !important;
+}
+.layoutExpanded .editor {
+  height: auto !important;
+  max-height: none;
+  min-height: var(--rd-sandbox-height);
+}
+.preview :global(.sp-preview-container) {
+  background: #fff;
+}
+.console {
+  border-top: 1px solid var(--rd-color-border);
+  max-height: 160px;
+  overflow: auto;
+  font-family: var(--rd-font-mono);
+  font-size: 13px;
+}
+.consoleLine {
+  padding: 4px 16px;
+  color: var(--rd-color-secondary);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.consoleLine + .consoleLine {
+  border-top: 1px solid var(--rd-color-border);
+}
+.warn {
+  background: var(--rd-callout-pitfall-bg);
+}
+.error {
+  background: var(--rd-color-console-bg);
+  color: var(--rd-color-console-text);
+}
+.description {
+  padding: 12px 16px;
+  font-size: var(--rd-font-size-small);
+  color: var(--rd-color-tertiary);
+  border-top: 1px solid var(--rd-color-border);
+}
+.placeholder {
+  padding: 24px;
+  color: var(--rd-color-tertiary);
+  font-size: var(--rd-font-size-small);
+}
+.staticBox {
+  background: var(--rd-color-code-bg);
+}
+.staticBody :global(.theme-code-block) {
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+@media (max-width: 767px) {
+  .layout > * {
+    min-width: 100%;
+  }
+  .editor {
+    height: 300px !important;
+  }
+}

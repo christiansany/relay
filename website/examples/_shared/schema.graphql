@@ -1,0 +1,136 @@
+# Shared schema for the runnable examples on relay.dev.
+# A small "newsfeed" domain: a viewer, users, stories, comments.
+
+interface Node {
+  id: ID!
+}
+
+type Query {
+  viewer: Viewer!
+  node(id: ID!): Node
+  user(id: ID!): User
+  story(id: ID!): Story
+  topStory: Story
+  newsfeed(first: Int, after: String): StoryConnection!
+  search(text: String!): [User!]!
+}
+
+type Viewer {
+  actor: User!
+  newsfeed(first: Int, after: String): StoryConnection!
+  suggestedUsers(first: Int, after: String): UserConnection!
+}
+
+type User implements Node {
+  id: ID!
+  name: String!
+  username: String!
+  profilePicture(scale: Float = 1): Image
+  bio: String
+  location: Location
+  joined: String!
+  friends(first: Int, after: String): UserConnection!
+  stories(first: Int, after: String): StoryConnection!
+  isFollowing: Boolean!
+  followerCount: Int!
+}
+
+type Location {
+  name: String!
+}
+
+type Image {
+  uri: String!
+  width: Int!
+  height: Int!
+  altText: String
+}
+
+type Story implements Node {
+  id: ID!
+  title: String!
+  summary: String
+  text: String!
+  createdAt: String!
+  category: Category!
+  thumbnail: Image
+  poster: User!
+  likeCount: Int!
+  doesViewerLike: Boolean!
+  comments(first: Int, after: String): CommentConnection!
+}
+
+enum Category {
+  EDUCATION
+  NEWS
+  COOKING
+  TECH
+}
+
+type Comment implements Node {
+  id: ID!
+  text: String!
+  author: User!
+  createdAt: String!
+}
+
+type StoryConnection {
+  edges: [StoryEdge!]!
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+type StoryEdge {
+  cursor: String!
+  node: Story!
+}
+type UserConnection {
+  edges: [UserEdge!]!
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+type UserEdge {
+  cursor: String!
+  node: User!
+}
+type CommentConnection {
+  edges: [CommentEdge!]!
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+type CommentEdge {
+  cursor: String!
+  node: Comment!
+}
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+  startCursor: String
+  endCursor: String
+}
+
+type Mutation {
+  likeStory(id: ID!, doesLike: Boolean!): LikeStoryPayload!
+  postComment(storyId: ID!, text: String!): PostCommentPayload!
+  followUser(id: ID!, follow: Boolean!): FollowUserPayload!
+  updateProfile(name: String, bio: String): UpdateProfilePayload!
+}
+
+type LikeStoryPayload {
+  story: Story!
+}
+type PostCommentPayload {
+  story: Story!
+  commentEdge: CommentEdge!
+}
+type FollowUserPayload {
+  user: User!
+}
+type UpdateProfilePayload {
+  user: User!
+}
+
+type Subscription {
+  storyLikeUpdated(id: ID!): Story!
+  newComment(storyId: ID!): CommentEdge!
+  newStory: StoryEdge!
+}

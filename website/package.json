@@ -16,23 +16,36 @@
     "crowdin-download": "crowdin-cli --config ../crowdin.yaml download -b main",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
-    "docusaurus": "docusaurus"
+    "docusaurus": "docusaurus",
+    "examples:compile": "node scripts/examples-compile.mjs",
+    "examples:verify": "node scripts/examples-verify.mjs",
+    "check:signatures": "node scripts/check-signatures.js",
+    "gen:reference": "node scripts/gen-reference.js",
+    "test:e2e": "playwright test -c e2e/playwright.config.js",
+    "check:mdx": "node scripts/check-mdx.js",
+    "gen:directives": "node scripts/gen-directives-index.js"
   },
   "dependencies": {
+    "@codesandbox/sandpack-react": "^2.20.0",
     "@docusaurus/core": "^3.6.3",
     "@docusaurus/faster": "^3.6.3",
     "@docusaurus/plugin-client-redirects": "^3.6.3",
     "@docusaurus/preset-classic": "^3.6.3",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@fontsource/source-code-pro": "^5.3.0",
     "@mdx-js/react": "^3.0.0",
     "classnames": "^2.2.6",
     "clsx": "^1.1.1",
     "docusaurus-plugin-internaldocs-fb": "^1.19.1",
+    "graphql": "^17.0.2",
     "lz-string": "^1.4.4",
     "monaco-editor": "^0.24.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
+    "react-relay": "^21.0.1",
     "react-syntax-highlighter": "15.3.1",
     "relay-compiler-playground": "0.0.3",
+    "relay-runtime": "^21.0.1",
     "spec-md": "^3.0.2"
   },
   "resolutions": {
@@ -40,7 +53,7 @@
     "**/react-dev-utils/loader-utils": "3.2.1",
     "@babel/traverse": "^7.23.2",
     "minimatch": "^3.1.4",
-    "@pnpm/npm-conf":"3.0.2"
+    "@pnpm/npm-conf": "3.0.2"
   },
   "prettier": {
     "arrowParens": "avoid",
@@ -50,5 +63,13 @@
     "singleQuote": true,
     "trailingComma": "all",
     "parser": "flow"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@types/react-relay": "^18.2.1",
+    "@types/relay-runtime": "^20.1.1",
+    "relay-compiler": "21.0.1",
+    "typescript": "^7.0.2"
   }
 }

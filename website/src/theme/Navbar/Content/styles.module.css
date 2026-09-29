@@ -1,0 +1,58 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.left {
+  flex: 0 0 auto;
+  min-width: 0;
+}
+.search {
+  flex: 1 1 auto;
+  display: flex;
+  min-width: 0;
+}
+.right {
+  flex: 0 0 auto;
+  gap: 4px;
+}
+.sections {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.colorModeToggle {
+  margin: 0 2px;
+}
+.github {
+  color: var(--rd-color-secondary);
+}
+@media (max-width: 996px) {
+  .sections {
+    display: none;
+  }
+  .search {
+    justify-content: flex-end;
+    flex: 1 1 auto;
+  }
+}
+@media (max-width: 996px) {
+  .github {
+    display: none;
+  }
+  .search {
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+  .search :global([class*='navbarSearchContainer']) {
+    position: static;
+    right: auto;
+  }
+}

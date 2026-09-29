@@ -1,0 +1,85 @@
+/**
+ * Copyright (c) Meta Platforms, Inc. and affiliates.
+ *
+ * This source code is licensed under the MIT license found in the
+ * LICENSE file in the root directory of this source tree.
+ */
+
+.deepDive {
+  margin: 32px 0;
+  padding: 0;
+  border-radius: var(--rd-radius-card);
+  background: var(--rd-color-card);
+  color: var(--rd-color-secondary);
+  border: 0;
+}
+.summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.summary::-webkit-details-marker,
+.summary::marker {
+  display: none;
+  content: '';
+}
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--rd-font-size-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--rd-purple-50);
+}
+html[data-theme='dark'] .label {
+  color: var(--rd-purple-30);
+}
+.title h2,
+.title h3,
+.title h4,
+.title h5 {
+  margin: 0;
+  font-size: var(--rd-h3-size);
+  line-height: 1.3;
+  color: var(--rd-color-primary);
+}
+.title :global(.hash-link) {
+  display: none;
+}
+.excerpt {
+  font-size: var(--rd-font-size-small);
+  line-height: 1.6;
+}
+.toggle {
+  align-self: flex-start;
+  margin-top: 8px;
+}
+.body {
+  padding: 0 32px 24px;
+}
+.body > :first-child {
+  margin-top: 0;
+}
+.body > :last-child {
+  margin-bottom: 0;
+}
+.body :global(.theme-code-block) {
+  margin: 16px 0;
+}
+@media (max-width: 639px) {
+  .deepDive {
+    border-radius: 0;
+    margin-left: calc(-1 * var(--rd-gutter));
+    margin-right: calc(-1 * var(--rd-gutter));
+  }
+  .summary,
+  .body {
+    padding-left: var(--rd-gutter);
+    padding-right: var(--rd-gutter);
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "relay-docs-examples",
+  "private": true,
+  "type": "module",
+  "description": "Runnable examples embedded in relay.dev. See README.md."
+}
